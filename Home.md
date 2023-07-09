@@ -5,3 +5,9 @@
 
 ## 작성 예정
 - [2023 좋은 코드에 대한 결론](2023-좋은-코드에-대한-결론)
+
+## 선행개발 리서치 TODO
+- https://developer.chrome.com/tags/origin-trials/
+- https://developer.chrome.com/blog/new-in-webgpu-115/
+- https://developer.chrome.com/blog/compute-pressure-origin-trial-2/
+- https://developer.chrome.com/blog/soft-navigations-experiment/
