@@ -285,8 +285,3 @@ main().then(console.log);
 // 6000
 ```
 
-#### 참고자료
-- [인프런](https://www.inflearn.com/course/functional-es6#curriculum) 함수형 프로그래밍과 JavaScript ES6+ - 비동기:동시성 프로그래밍 1
-- [Youtube](https://youtu.be/fWRMM6AaMMc) NAVER 테크톡 - 함수형 자바스크립트와 동시성 프로그래밍
-- [Youtube](https://youtu.be/_aFGnJUUmKA) 코드스피츠77 - ES6+ 기초편 6회차
-- RxJs 퀵스타트 도서 - 자바스크립트 비동기 처리 과정과 RxJS 스케줄러
