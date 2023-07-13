@@ -4,6 +4,8 @@
 타입스크립트의 탬플릿 리터럴과 infer를 활용하면 사용하면 안되는 클래스명과 쌍으로 사용해야 하는 클래스명을 타입을 통해 알 수 있다.
 
 ## Tailwind ClassName `fill-*` 대신 `text-` 사용하도록 처리
+fill-*를 사용하면 text-*로 사용하라고 알려준다.
+
 ```ts
 T extends `${infer U}fill${infer V}` ? `${U}text${V}` : T
 ```
@@ -44,10 +46,11 @@ export type RequirePair<
   : T extends `${infer U}${Right}${infer Size}`
   ? SizeClass<U, "", Size, Left, Right>
   : T;
-
 ```
 
 ## Tailwind ClassName Prefix Filter
+
+### 타입 정의
 ```ts
 type FilterString<
   S extends string,
@@ -77,7 +80,10 @@ type Join<S extends string[], D extends string> = S extends [
 type TrimRight<T extends string> = T extends `${infer R} `
   ? `${TrimRight<R>}`
   : T;
+```
 
+### 사용 예제
+```ts
 export type DisallowClassName<
   S extends string,
   Prefix extends string,
