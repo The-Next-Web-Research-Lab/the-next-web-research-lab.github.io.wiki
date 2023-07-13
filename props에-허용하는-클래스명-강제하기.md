@@ -1,9 +1,14 @@
-#### Tailwind ClassName `fill-*` 대신 `text-` 사용하도록 처리
+## 서사
+컴포넌트 Props에 tailwindcss의 클래스명을 받을 때가 있다. 타입 선언할 때 단순하게 string으로만 정의하기도 하는데, string으로 정의해서 의도하지 않게 버그가 발생하는 경우가 있었다. 예를 들어서 아이콘 컴포넌트에서 w-*, h-*를 함께 받아야 하는데, string으로만 정의하면 컴파일 타임에 알 수 없다.
+
+타입스크립트의 탬플릿 리터럴과 infer를 활용하면 사용하면 안되는 클래스명과 쌍으로 사용해야 하는 클래스명을 타입을 통해 알 수 있다.
+
+## Tailwind ClassName `fill-*` 대신 `text-` 사용하도록 처리
 ```ts
 T extends `${infer U}fill${infer V}` ? `${U}text${V}` : T
 ```
 
-#### Pair ClassName
+## Pair ClassName
 w-*와 h-*가 항상 같은 사이즈를 사용해야 할 때 사용한 타입이다.
 
 ```ts
@@ -42,7 +47,7 @@ export type RequirePair<
 
 ```
 
-#### Tailwind ClassName Prefix Filter
+## Tailwind ClassName Prefix Filter
 ```ts
 type FilterString<
   S extends string,
