@@ -51,6 +51,17 @@ export type RequirePair<
 
 ### 사용 예제
 ```ts
+type Props<T> = { 
+    className: RequirePair<T, 'w-', 'h-'>
+}
+function something <T extends string> ({ className }: Props<T>) {}
+
+// w-, h- 둘 중 하나를 사용하지 않아 에러 미발생
+something({className: 'text-lg'});
+
+// w- 하나만 사용해서 에러 발생
+// Type '"text-lg w-10"' is not assignable to type '"text-lg w-10 h-10"'.
+something({className: 'text-lg w-10'});
 ```
 
 ## Tailwind ClassName Prefix Filter
