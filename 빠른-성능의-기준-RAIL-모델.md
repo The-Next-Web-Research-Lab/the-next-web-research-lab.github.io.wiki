@@ -1,3 +1,8 @@
+---
+title: 빠른 성능의 기준 RAIL 모델
+---
+# 빠른 성능의 기준 RAIL 모델
+
 > [https://web.dev/rail/](https://web.dev/rail/)
 
 RAIL은 웹 앱의 주요 작업인 Response, Animation, Idle, Load의 약자다. 사용자의 경험을 주요 작업으로 나누고 각각의 성능 목표를 정의하는 데 도움이 된다. 성능 목표는 [사용자가 지연을 인식하는 방식에 대한 컨텍스트 및 UX 연구](https://www.nngroup.com/articles/response-times-3-important-limits/)를 기반으로 정의되었다.
