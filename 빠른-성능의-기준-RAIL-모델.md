@@ -1,7 +1,7 @@
 ---
-title: 빠른 성능의 기준 RAIL 모델
+title: RAIL 모델 : 웹 사이트 성능의 기본
 ---
-# 빠른 성능의 기준 RAIL 모델
+# RAIL 모델 : 웹 사이트 성능의 기본
 
 > [https://web.dev/rail/](https://web.dev/rail/)
 
