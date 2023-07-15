@@ -2,10 +2,7 @@
 title: RAIL 모델 - 웹 사이트 성능의 기본
 ---
 # RAIL 모델 - 웹 사이트 성능의 기본
-
-> [https://web.dev/rail/](https://web.dev/rail/)
-
-RAIL은 웹 앱의 주요 작업인 Response, Animation, Idle, Load의 약자다. 사용자의 경험을 주요 작업으로 나누고 각각의 성능 목표를 정의하는 데 도움이 된다. 성능 목표는 [사용자가 지연을 인식하는 방식에 대한 컨텍스트 및 UX 연구](https://www.nngroup.com/articles/response-times-3-important-limits/)를 기반으로 정의되었다.
+[RAIL](https://web.dev/rail/)은 웹 사이트의 주요 작업인 Response, Animation, Idle, Load에서 각 단어의 첫번째 글자를 따서 RAIL로 네이밍되었습니다. RAIL을 통해서 사용자의 경험을 주요 작업으로 나누고 각각의 성능 목표를 정의하는 데 도움이 됩니다. RAIL에서 권장하는 성능 목표는 [사용자가 지연을 인식하는 방식에 대한 컨텍스트 및 UX 연구](https://www.nngroup.com/articles/response-times-3-important-limits/)를 기반으로 정의되었습니다.
 
 ## 성능 지연 시간에 따른 사용자 경험
 #### 1. 0 ~ 16ms
