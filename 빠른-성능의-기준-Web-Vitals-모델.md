@@ -1,6 +1,7 @@
 ---
-title: Web Vitals - 웹 사이트 성능의 기본
+title: Web Vitals - 웹 성능 최적화 기본
 ---
+# Web Vitals - 웹 성능 최적화 기본
 
 [Web Vitals](https://web.dev/vitals/)은 좋은 UX를 제공하기 위해 Google에서 제안하는 성능 품질 지침이다. Google에서 제공한 도구와 측정 항목은 숙련도에 따라서 UX 품질을 파악하기 힘들다는 사실을 발견했다. 그래서 Web Vitals은 환경을 단순화해서 품질 개선에 도움이 되는 것에 초점을 맞췄다.
 
