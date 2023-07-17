@@ -61,6 +61,7 @@
 ## 작성 예정
 - [2023 좋은 코드에 대한 결론](2023-좋은-코드에-대한-결론)
 - [면접관 가이드](면접관-가이드)
+- https://web.dev/6-css-snippets-every-front-end-developer-should-know-in-2023/
 
 ## 선행개발 리서치 TODO
 - https://developer.chrome.com/tags/origin-trials/
