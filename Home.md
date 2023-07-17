@@ -1,6 +1,9 @@
 ## 기존에 작성한 것 추가하기
 > 추천도서 추가 https://github.com/ChoDragon9/posts/wiki/%EB%8F%84%EC%84%9C
 
+### 생각정리
+- [ ] [챗봇](챗봇)
+
 ### 0장 자바스크립트
 - [ ] [Decorators](Decorators)
 - [ ] [Event](Event)
