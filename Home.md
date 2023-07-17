@@ -2,6 +2,7 @@
 
 ### 0장 자바스크립트
 - [ ] [Decorators](Decorators)
+- [ ] [Event](Event)
 
 ### 10장 추천도서
 - [ ] 정리완료 [클린 코드](클린-코드)
