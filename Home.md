@@ -13,6 +13,8 @@
 ### 11장 타입스크립트
 > https://github.com/ChoDragon9/posts/wiki/%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%ACn%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC#typescript
 
+### 12장 트러블 슈팅
+
 ### 2장 리팩터링
 - [ ] [BDD & TDD](BDD-TDD)
 - [ ] [테스트 종류](테스트-종류)
