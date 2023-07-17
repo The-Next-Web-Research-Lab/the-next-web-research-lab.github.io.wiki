@@ -4,6 +4,9 @@
 - [ ] [Decorators](Decorators)
 - [ ] [Event](Event)
 
+### 2장 리팩터링
+- [ ] [BDD & TDD](BDD-TDD)
+
 ### 3장 프로젝트 관리
 - [ ] [소프트웨어 생명주기](소프트웨어-생명주기)
 
