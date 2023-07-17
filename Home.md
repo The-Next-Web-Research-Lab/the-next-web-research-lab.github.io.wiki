@@ -3,6 +3,7 @@
 ### 0장 자바스크립트
 - [ ] [Decorators](Decorators)
 - [ ] [Event](Event)
+- [ ] [코딩팁](코딩팁)
 
 ### 2장 리팩터링
 - [ ] [BDD & TDD](BDD-TDD)
