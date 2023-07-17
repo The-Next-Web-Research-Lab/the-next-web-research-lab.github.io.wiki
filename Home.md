@@ -5,6 +5,7 @@
 - [ ] [Decorators](Decorators)
 - [ ] [Event](Event)
 - [ ] [코딩팁](코딩팁)
+- [ ] [동시성과-병렬성](동시성과-병렬성)
 
 ### 2장 리팩터링
 - [ ] [BDD & TDD](BDD-TDD)
