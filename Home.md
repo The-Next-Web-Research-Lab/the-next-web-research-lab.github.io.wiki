@@ -2,7 +2,7 @@
 > 추천도서 추가 https://github.com/ChoDragon9/posts/wiki/%EB%8F%84%EC%84%9C
 
 ### 생각정리
-- [ ] [챗봇](챗봇)
+- [ ] 정리완료 [챗봇](챗봇)
 
 ### 2장 리팩터링
 - [ ] [BDD & TDD](BDD-TDD)
