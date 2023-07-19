@@ -1,6 +1,5 @@
 ---
 title: TDD와 BDD 비교
-
 ---
 
 # TDD와 BDD 비교
