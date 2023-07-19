@@ -1,10 +1,8 @@
 ## 기존에 작성한 것 추가하기
 > 추천도서 추가 https://github.com/ChoDragon9/posts/wiki/%EB%8F%84%EC%84%9C
 
-### 생각정리
-- [x] 정리완료 [좋은 코드에 대한 결론](https://github.com/The-Next-Web-Research-Lab/the-next-web-research-lab.github.io/wiki/since-2019.05,-4%EB%85%84%EA%B0%84-%EA%B3%A0%EB%AF%BC%ED%95%9C-%EC%A2%8B%EC%9D%80-%EC%BD%94%EB%93%9C%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B2%B0%EB%A1%A0)
 
-### 13장 테스트
+### 2장 리팩터링
 - [ ] 네이버 블로그 용 [BDD & TDD](BDD-TDD)
 - [ ] [테스트 종류](테스트-종류)
 - [ ] [테스트 작성](테스트-작성)
