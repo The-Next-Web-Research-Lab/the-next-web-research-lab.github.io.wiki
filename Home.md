@@ -11,7 +11,10 @@
 - [ISP 인터페이스 분리 원칙](ISP-인터페이스-분리-원칙)
 - [DIP 의존성 역전 원칙](DIP-의존성-역전-원칙)
 
-### 0장 자바스크립트
+### 0장 자바스크립트 => 언어
+> https://github.com/ChoDragon9/posts/wiki/%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%ACn%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC#typescript
+
+- [TypeScript Union Type](TypeScript-Union-Type)
 - [ ] [Decorators](Decorators)
 - [ ] [Event](Event)
 - [ ] [코딩팁](코딩팁)
@@ -20,6 +23,7 @@
 - [ ] [package-lock.json](package-lock-json)
 - [PDF 리더](PDF-리더)
 - [순수 함수와 일급 함수](순수-함수와-일급-함수)
+- [CSS 방법론](CSS-방법론)
 
 ### 프로젝트 관리
 - [ ] [신호등-모델](신호등-모델)
@@ -30,19 +34,14 @@
 ### 9장
 - [웹펙 성능 개선 포인트](웹펙-성능-개선-포인트)
 
-### 11장 타입스크립트
-> https://github.com/ChoDragon9/posts/wiki/%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%ACn%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC#typescript
-
-- [TypeScript Union Type](TypeScript-Union-Type)
-
-### 12장 트러블 슈팅
+### 11장 트러블 슈팅
 > https://github.com/ChoDragon9/posts/wiki/%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4
 
 > https://github.com/ChoDragon9/posts/wiki/22-01-%ED%86%A0%EC%9D%B4-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%9A%8C%EA%B3%A0
 
 - [ ] [[intellij] 확장자 안열릴 때](intellij-확장자-안열릴-때)
 
-### 13장 DevOps
+### 12장 DevOps
 > https://github.com/ChoDragon9/posts/wiki/DevOps
 
 ### 10장 도서 리뷰
