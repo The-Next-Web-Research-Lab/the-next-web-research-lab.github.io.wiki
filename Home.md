@@ -1,5 +1,4 @@
 ## 기존에 작성한 것 추가하기
-> 추천도서 추가 https://github.com/ChoDragon9/posts/wiki/%EB%8F%84%EC%84%9C
 
 ### 1장 좋은 코드
 - [의존성 역전](의존성-역전)
@@ -36,6 +35,9 @@
 > https://github.com/ChoDragon9/posts/wiki/%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4
 
 - [ ] [[intellij] 확장자 안열릴 때](intellij-확장자-안열릴-때)
+
+### 13장 DevOps
+> https://github.com/ChoDragon9/posts/wiki/DevOps
 
 ### 10장 도서 리뷰
 - [ ] [심플 소프트웨어](심플-소프트웨어)
