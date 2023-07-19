@@ -16,6 +16,7 @@
 - [ ] [동시성과-병렬성](동시성과-병렬성)
 - [ ] [WebDriver screenshot](WebDriver-screenshot)
 - [ ] [package-lock.json](package-lock-json)
+- [PDF 리더](PDF-리더)
 
 ### 프로젝트 관리
 - [ ] [신호등-모델](신호등-모델)
