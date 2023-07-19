@@ -6,9 +6,9 @@
 ### 생각정리
 - [사용성 리뷰 사례](사용성-리뷰-사례)
 - [인증과 인가 구분하기](인증과-인가-구분하기)
-- [색 공간](색-공간)
-- [Color Space 시리즈 HSL HSV](Color-Space-시리즈-HSL-HSV)
-- [Color Space 시리즈 LCH LAB](Color-Space-시리즈-LCH-LAB)
+- [Color Space 시리즈 - 먼셀의 색체계](Color-Space-시리즈-먼셀의-색체계)
+- [Color Space 시리즈 - HSL HSV](Color-Space-시리즈-HSL-HSV)
+- [Color Space 시리즈 - LCH LAB](Color-Space-시리즈-LCH-LAB)
 
 ### 1장 좋은 코드
 - [의존성 역전](의존성-역전)
