@@ -129,7 +129,7 @@ const map = function (transformationFn) {
 }
 ```
 
-#### RxJS란?
+### RxJS란?
 RxJS의 공식 사이트에서는 다음과 같이 정의하고 있다.
 > RxJS를 Observable를 사용하여 비동기 및 이벤트 기반 프로그램을 작성하기 위한 라이브러리이다.
 
