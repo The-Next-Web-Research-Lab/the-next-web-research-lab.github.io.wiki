@@ -16,6 +16,7 @@
 - [ ] [WebDriver screenshot](WebDriver-screenshot)
 - [ ] [package-lock.json](package-lock-json)
 - [PDF 리더](PDF-리더)
+- [순수 함수와 일급 함수](순수-함수와-일급-함수)
 
 ### 프로젝트 관리
 - [ ] [신호등-모델](신호등-모델)
