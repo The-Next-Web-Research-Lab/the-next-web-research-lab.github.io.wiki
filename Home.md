@@ -25,6 +25,7 @@
 - [순수 함수와 일급 함수](순수-함수와-일급-함수)
 - [CSS 방법론](CSS-방법론)
 - [CSS flex](css-flex)
+- [Float vs Flex vs Grid](Float-vs-Flex-vs-Grid)
 
 ### 프로젝트 관리
 - [ ] [신호등-모델](신호등-모델)
