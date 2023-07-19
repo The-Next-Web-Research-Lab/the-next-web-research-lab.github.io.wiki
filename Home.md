@@ -27,6 +27,8 @@
 - [CSS flex](css-flex)
 - [Float vs Flex vs Grid](Float-vs-Flex-vs-Grid)
 - [Persistent Data Structures](Persistent-Data-Structures)
+- [퍼셉트론 알고리즘](퍼셉트론-알고리즘)
+- [신경망 함수](신경망-함수)
 
 ### 프로젝트 관리
 - [ ] [신호등-모델](신호등-모델)
