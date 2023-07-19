@@ -8,6 +8,7 @@
 - [ ] [Event](Event)
 - [ ] [코딩팁](코딩팁)
 - [ ] [동시성과-병렬성](동시성과-병렬성)
+- [ ] [WebDriver screenshot](WebDriver-screenshot)
 
 ### 11장 타입스크립트
 > https://github.com/ChoDragon9/posts/wiki/%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%ACn%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC#typescript
