@@ -1,8 +1,8 @@
 ---
 title: SOLID 원칙 시리즈 - 단일 책임 원칙
 ---
-
-# SRP: 단일 책임 원칙 (Single Responsibility Principle)
+# SOLID 원칙 시리즈 - 단일 책임 원칙
+## SRP: 단일 책임 원칙 (Single Responsibility Principle)
 역사적으로 SRP는 "단일 모듈은 변경의 이유가 하나. 오직 하나뿐이어야 한다."로 기술되어 있다.
 
 **변경의 이유**는 무엇을 의미하는 할까? 소프트웨어 시스템은 사용자와 이해관계자를 만족시키기 위해 변경된다.
