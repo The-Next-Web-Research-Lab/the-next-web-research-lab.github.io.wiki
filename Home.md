@@ -2,7 +2,7 @@
 - [ ] 정리완료 [사용성 리뷰 사례](사용성-리뷰-사례)
 - [ ] 정리완료 [인증과 인가 구분하기](인증과-인가-구분하기)
 - [ ] 정리완료 [Color Space 시리즈 - 먼셀의 색체계](Color-Space-시리즈-먼셀의-색체계)
-- [ ] [Color Space 시리즈 - HSL HSV](Color-Space-시리즈-HSL-HSV)
+- [ ] 정리완료 [Color Space 시리즈 - HSL HSV](Color-Space-시리즈-HSL-HSV)
 - [ ] [Color Space 시리즈 - LCH LAB](Color-Space-시리즈-LCH-LAB)
 
 ### 1장 좋은 코드
