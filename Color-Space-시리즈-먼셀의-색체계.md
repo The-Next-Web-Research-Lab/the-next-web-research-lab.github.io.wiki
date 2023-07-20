@@ -53,8 +53,3 @@ title: Color Space 시리즈 먼셀의 색체계
 - 감산 혼합이나 가산 혼합보다 색상의 지정이 직관적이기 때문에 시각 예술에 자주 쓰임
   - HSV 색 공간의 색은 어둡고 흐린 파랑과 같이 언어로 표현하기 적합하다
 - 색상은 사람의 눈에 보이는 전자기파의 영역인 가시광선을 기반으로 한다.
-
-## 참조문서
-- [색 공간 - 위키백과](https://ko.m.wikipedia.org/wiki/%EC%83%89_%EA%B3%B5%EA%B0%84)
-- [먼셀의 색체계](https://travel-blog.tistory.com/125)
-- [HSV 색 공간](https://ko.m.wikipedia.org/wiki/HSV_%EC%83%89_%EA%B3%B5%EA%B0%84)
