@@ -1,4 +1,9 @@
-### ISP: 인터페이스 분리 원칙 (Interface Segregation Principle)
+---
+title: SOLID 원칙 시리즈 - 인터페이스 분리 원칙
+---
+# SOLID 원칙 시리즈 - 인터페이스 분리 원칙
+
+## ISP: 인터페이스 분리 원칙 (Interface Segregation Principle)
 Ops 클래스 그리고 op1, op2, op3 오퍼레이션이 있고 사용자 클래스인 User1, User2, User3가 있다고 가정하겠다.
 
 User1은 op1만 사용하고, User2은 op2만 사용하고, User3은 op3만 사용한다. Ops의 오퍼레이션이 하나라도 수정되면 사용자 클래스는 모두 수정되어야 한다. 각 사용자 클래스는 사용하지 않는 오퍼레이션에 의존하고 있다.
