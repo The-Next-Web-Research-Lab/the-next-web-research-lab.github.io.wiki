@@ -1,7 +1,7 @@
 ---
-title: Color Space 시리즈 먼셀의 색체계
+title: Color Space 시리즈 - 먼셀의 색체계
 ---
-# Color Space 시리즈 먼셀의 색체계
+# Color Space 시리즈 - 먼셀의 색체계
 ## 먼셀의 색체계(Munsell color theory)
 미국의 화가이자 색채 교육자 앨버트 헨리 먼셀(Albert Henry Munsell)은 
 색의 세 가지 속성인 색상(Hue), 명도(Value), 채도(Chroma)에 따라서 색상을 배치했다.
