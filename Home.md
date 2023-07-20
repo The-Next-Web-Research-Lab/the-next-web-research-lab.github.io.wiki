@@ -1,17 +1,17 @@
 ### 생각정리
-- [사용성 리뷰 사례](사용성-리뷰-사례)
-- [인증과 인가 구분하기](인증과-인가-구분하기)
-- [Color Space 시리즈 - 먼셀의 색체계](Color-Space-시리즈-먼셀의-색체계)
-- [Color Space 시리즈 - HSL HSV](Color-Space-시리즈-HSL-HSV)
-- [Color Space 시리즈 - LCH LAB](Color-Space-시리즈-LCH-LAB)
+- [ ] [사용성 리뷰 사례](사용성-리뷰-사례)
+- [ ] [인증과 인가 구분하기](인증과-인가-구분하기)
+- [ ] [Color Space 시리즈 - 먼셀의 색체계](Color-Space-시리즈-먼셀의-색체계)
+- [ ] [Color Space 시리즈 - HSL HSV](Color-Space-시리즈-HSL-HSV)
+-[ ] [Color Space 시리즈 - LCH LAB](Color-Space-시리즈-LCH-LAB)
 
 ### 1장 좋은 코드
-- [의존성 역전](의존성-역전)
-- [SRP 단일 책임 원칙](SRP-단일-책임-원칙)
-- [OCP 개방 폐쇄 원칙](OCP-개방-폐쇄-원칙)
-- [LSP 리스코프 치환 원칙](LSP-리스코프-치환-원칙)
-- [ISP 인터페이스 분리 원칙](ISP-인터페이스-분리-원칙)
-- [DIP 의존성 역전 원칙](DIP-의존성-역전-원칙)
+- [ ] [의존성 역전](의존성-역전)
+- [ ] [SRP 단일 책임 원칙](SRP-단일-책임-원칙)
+- [ ] [OCP 개방 폐쇄 원칙](OCP-개방-폐쇄-원칙)
+- [ ] [LSP 리스코프 치환 원칙](LSP-리스코프-치환-원칙)
+- [ ] [ISP 인터페이스 분리 원칙](ISP-인터페이스-분리-원칙)
+- [ ] [DIP 의존성 역전 원칙](DIP-의존성-역전-원칙)
 
 ### 0장 자바스크립트 => 프로그래밍 언어
 > https://github.com/ChoDragon9/posts/wiki/%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%ACn%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC#typescript
@@ -23,21 +23,21 @@
 - [ ] [동시성과-병렬성](동시성과-병렬성)
 - [ ] [WebDriver screenshot](WebDriver-screenshot)
 - [ ] [package-lock.json](package-lock-json)
-- [PDF 리더](PDF-리더)
-- [순수 함수와 일급 함수](순수-함수와-일급-함수)
-- [CSS 방법론](CSS-방법론)
-- [CSS flex](css-flex)
-- [Float vs Flex vs Grid](Float-vs-Flex-vs-Grid)
-- [Persistent Data Structures](Persistent-Data-Structures)
-- [퍼셉트론 알고리즘](퍼셉트론-알고리즘)
-- [신경망 함수](신경망-함수)
-- [모노레포](모노레포)
+- [ ] [PDF 리더](PDF-리더)
+- [ ] [순수 함수와 일급 함수](순수-함수와-일급-함수)
+- [ ] [CSS 방법론](CSS-방법론)
+- [ ] [CSS flex](css-flex)
+- [ ] [Float vs Flex vs Grid](Float-vs-Flex-vs-Grid)
+- [ ] [Persistent Data Structures](Persistent-Data-Structures)
+- [ ] [퍼셉트론 알고리즘](퍼셉트론-알고리즘)
+- [ ] [신경망 함수](신경망-함수)
+- [ ] [모노레포](모노레포)
 
 ### 프로젝트 관리
 - [ ] [신호등-모델](신호등-모델)
 - [ ] [Dockerfile 명령어](Dockerfile-명령어)
-- [UI 라이브러리 선택 기준](UI-라이브러리-선택-기준)
-- [Webpack Concept](Webpack-Concept)
+- [ ] [UI 라이브러리 선택 기준](UI-라이브러리-선택-기준)
+- [ ] [Webpack Concept](Webpack-Concept)
 
 ### 9장
 - [웹펙 성능 개선 포인트](웹펙-성능-개선-포인트)
@@ -56,13 +56,13 @@
 - [ ] [심플 소프트웨어](심플-소프트웨어)
 - [ ] [생각정리스피치](생각정리스피치)
 - [ ] [일하는 방법을 제대로 배운 건 처음입니다](일하는-방법을-제대로-배운-건-처음입니다)
-- [클린 소프트웨어](클린-소프트웨어)
-- [물 흐르듯 대화하는 기술](물-흐르듯-대화하는-기술)
-- [프로그래밍 클로저](프로그래밍-클로저)
-- [You don't know js](you-dont-know-js)
-- 초중급) [함수형 자바스크립트 | 루이스 아텐시오](함수형-자바스크립트-|-루이스-아텐시오)
-- 고급) [함수형 자바스크립트 | 마이클 포거스](함수형-자바스크립트-|-마이클-포거스)
-- [RxJs 퀵스타트](RxJs-퀵스타트)
+- [ ] [클린 소프트웨어](클린-소프트웨어)
+- [ ] [물 흐르듯 대화하는 기술](물-흐르듯-대화하는-기술)
+- [ ] [프로그래밍 클로저](프로그래밍-클로저)
+- [ ] [You don't know js](you-dont-know-js)
+- [ ] 초중급) [함수형 자바스크립트 | 루이스 아텐시오](함수형-자바스크립트-|-루이스-아텐시오)
+- [ ] 고급) [함수형 자바스크립트 | 마이클 포거스](함수형-자바스크립트-|-마이클-포거스)
+- [ ] [RxJs 퀵스타트](RxJs-퀵스타트)
 
 ---
 
