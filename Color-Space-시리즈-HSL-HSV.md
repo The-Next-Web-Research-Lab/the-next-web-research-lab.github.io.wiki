@@ -4,7 +4,7 @@ title: Color Space 시리즈 - HSL HSV
 
 # Color Space 시리즈 - HSL HSV
 ## HSL
-https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/hsl
+> https://developer.mozilla.org/en-US/docs/Web/CSS/color_value/hsl
 
 ### 휘색(Hue)
 휘색은 색상의 종류를 나타내는 각도로 표현되며, 휘색은 빨강, 노랑, 초록, 파랑, 남색, 보라 등의 기본적인 색상을 나타냅니다.
