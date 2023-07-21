@@ -11,7 +11,7 @@ title: JavaScript - Decorators
 
 ## Decorators 실용성
 JavaScript에서는 Decorators를 사용할 수 없지만 [TypeScript에서 Decorators](https://www.typescriptlang.org/docs/handbook/decorators.html)를 사용할 수 있다.
-그래서 서버 프레임워크 [nestjs](https://docs.nestjs.com/controllers)와 프런트 엔드 프레임워크 [Angular](https://angular.kr/guide/what-is-angular)에서는 공식적으로 사용 중이다.
+그래서 Node.js Framework [nestjs](https://docs.nestjs.com/controllers)와 Front-end Framework [Angular](https://angular.kr/guide/what-is-angular)에서는 공식적으로 사용 중이다.
 
 ```js
 @defineElement('num-counter')
