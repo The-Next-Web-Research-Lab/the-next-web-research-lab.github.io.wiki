@@ -28,6 +28,7 @@ addEventListener(
   [호출 시점 true: 캡쳐링, false: 버블링]
 )
 ```
+
 ```js
 const onLoad = () => {};
 window.addEventListener(
