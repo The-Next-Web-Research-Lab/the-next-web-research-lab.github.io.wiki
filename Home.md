@@ -2,8 +2,6 @@
 > https://github.com/ChoDragon9/posts/wiki/%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%ACn%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC#typescript
 
 - [ ] [동시성과-병렬성](동시성과-병렬성)
-- [ ] [package-lock.json](package-lock-json)
-- [ ] [PDF 리더](PDF-리더)
 - [ ] [순수 함수와 일급 함수](순수-함수와-일급-함수)
 - [ ] [CSS 방법론](CSS-방법론)
 - [ ] [CSS flex](css-flex)
@@ -12,6 +10,8 @@
 - [ ] [퍼셉트론 알고리즘](퍼셉트론-알고리즘)
 - [ ] [신경망 함수](신경망-함수)
 - [ ] [모노레포](모노레포)
+- [ ] [package-lock.json](package-lock-json)
+- [ ] [PDF 리더](PDF-리더)
 
 ### 프로젝트 관리
 - [ ] [신호등-모델](신호등-모델)
