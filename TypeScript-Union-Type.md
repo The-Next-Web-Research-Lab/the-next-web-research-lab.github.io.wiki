@@ -33,7 +33,7 @@ TypeScript에서는 [타입 추론(type inference)](https://www.typescriptlang.o
 ```ts
 const getArea = (shape: Shape) => {
   if (shape.kind === "square") {
-    // Rectangle과 Circle의 프로퍼티를 사용하면 에러가 발생한다.
+    // 여기서 Rectangle과 Circle의 프로퍼티를 사용하면 에러가 발생한다.
     return shape.size * shape.size;
   }
   // 생략
