@@ -21,5 +21,18 @@ title: Event의 역사와 정의
 - 이벤트 캡처링은 이벤트가 의도한 요소에 도달하기 전에 잡아채려는 목적으로 디자인
 
 ### API
-- addEventListener/removeEventListener
-- ([이벤트 이름], [핸들러], [호출 시점 true: 캡쳐링, false: 버블링])
+```
+addEventListener(
+  [이벤트 이름],
+  [핸들러],
+  [호출 시점 true: 캡쳐링, false: 버블링]
+)
+```
+```js
+const onLoad = () => {};
+window.addEventListener(
+  'load',
+  onLoad ,
+  false
+)
+```
