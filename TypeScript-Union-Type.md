@@ -1,8 +1,8 @@
 ---
-title: TypeScript - Union Type
+title: TypeScript - Union Type 정의와 사용법 간단 정리
 ---
 
-# TypeScript - Union Type
+# TypeScript - Union Type 정의와 사용법 간단 정리
 ## Union Type 이란?
 Union Type은 두 개 이상의 타입을 조합해서 정의한 타입이다.
 
@@ -31,14 +31,11 @@ type Shape = Square | Rectangle | Circle
 ### Union Type의 타입 추론
 TypeScript에서는 [타입 추론(type inference)](https://www.typescriptlang.org/docs/handbook/type-inference.html#contextual-typing)을 통해 각 타입을 추론하게 된다.
 ```ts
-const area = (shape: Shape) => {
-  switch (shape.kind) {
-    case 'square':
-      return shape.size * shape.size;
-    case 'rectangle':
-      return shape.height * shape.width;
-    case 'circle':
-      return Math.PI * shape.radius ** 2;
+const getArea = (shape: Shape) => {
+  if (shape.kind === "square") {
+    // Rectangle과 Circle의 프로퍼티를 사용하면 에러가 발생한다.
+    return shape.size * shape.size;
   }
+  // 생략
 }
 ```
