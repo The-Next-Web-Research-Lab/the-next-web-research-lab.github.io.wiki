@@ -13,6 +13,10 @@ title: JavaScript - Decorators
 JavaScript에서는 Decorators를 사용할 수 없지만 [TypeScript에서 Decorators](https://www.typescriptlang.org/docs/handbook/decorators.html)를 사용할 수 있다.
 그래서 Node.js Framework [nestjs](https://docs.nestjs.com/controllers)와 Front-end Framework [Angular](https://angular.kr/guide/what-is-angular)에서는 공식적으로 사용 중이다.
 
+### 코드 사용 예시
+- `@defineElement`: 커스텀 엘레멘트를 생성하는 기능
+- `@bound`: 디바운스 처리 기능
+- `@observed`: 필드를 감시하며 변경시 자동으로 `render()`를 호출하는 기능
 ```js
 @defineElement('num-counter')
 class Counter extends HTMLElement {
@@ -36,6 +40,3 @@ class Counter extends HTMLElement {
   }
 }
 ```
-- `@defineElement`: 커스텀 엘레멘트를 생성하는 기능
-- `@bound`: 디바운스 처리 기능
-- `@observed`: 필드를 감시하며 변경시 자동으로 `render()`를 호출하는 기능
