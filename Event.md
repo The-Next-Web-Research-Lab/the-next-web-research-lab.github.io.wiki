@@ -4,13 +4,13 @@ title: Event의 역사와 정의
 # Event의 역사와 정의
 ## Event의 역사
 - DOM Event API는 DOM Level 2에서 논리적으로 표준화하려는 시도했음
-- DOM Level 2이 개정 전 IE와 Netscape가 서로 정반대 `이벤트 흐름`을 채택함
-- IE는 이벤트 버블링, Netscape는 이벤트 캡쳐링을 지원
+- DOM Level 2의 개정 전, IE와 Netscape가 서로 정반대 `이벤트 흐름`을 채택함
+- IE는 이벤트 버블링, Netscape는 이벤트 캡쳐링을 지원함
+- 현재는 두 이벤트 흐름을 모두 지원함
 
 ## Event의 정의
 - javascript와 HTML 간의 상호작용을 담당
 - 옵져버 패턴으로 이벤트가 발생할 때만 리스너가 실행
-
 
 ### 이벤트 버블링
 - 이벤트 흐름상 문서 트리에서 가장 깊이 위치한 요소에서 시작해 거슬러 올라감
