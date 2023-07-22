@@ -4,8 +4,6 @@
 
 - [ ] [Float vs Flex vs Grid](Float-vs-Flex-vs-Grid)
 - [ ] [Persistent Data Structures](Persistent-Data-Structures)
-- [ ] [퍼셉트론 알고리즘](퍼셉트론-알고리즘)
-- [ ] [신경망 함수](신경망-함수)
 - [ ] [모노레포](모노레포)
 - [ ] [package-lock.json](package-lock-json)
 - [ ] [PDF 리더](PDF-리더)
