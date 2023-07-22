@@ -1,4 +1,7 @@
-### 글의 목적
+---
+title: CSS 레이아웃 비교: Float vs Flex vs Grid
+---
+# CSS 레이아웃 비교: Float vs Flex vs Grid
 레이아웃을 코딩하는 방법은 다양한 방법이 있습니다. Float, Flex, Grid 순서로 레이아웃을 배치하는 방법이 발전되었습니다.
 각 기술들의 차이와 가장 최근에 만들어진 Grid를 사용하면 어떤 장점이 있는 지 설명합니다.
 
