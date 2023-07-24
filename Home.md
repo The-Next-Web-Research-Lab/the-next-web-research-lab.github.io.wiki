@@ -1,7 +1,6 @@
 ### 11장 트러블 슈팅
 > https://github.com/ChoDragon9/posts/wiki/%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4
 
-> https://github.com/ChoDragon9/posts/wiki/22-01-%ED%86%A0%EC%9D%B4-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%9A%8C%EA%B3%A0
 - [ ] [useState 에러](useState-에러)
 - [ ] [[intellij] 확장자 안열릴 때](intellij-확장자-안열릴-때)
 
