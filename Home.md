@@ -1,6 +1,5 @@
 ### 4장
 - [ ] [useState 에러](useState-에러)
-- [ ] [[intellij] 확장자 안열릴 때](intellij-확장자-안열릴-때)
 
 ### 12장 DevOps
 > https://github.com/ChoDragon9/posts/wiki/DevOps
