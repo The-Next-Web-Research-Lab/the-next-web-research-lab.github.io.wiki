@@ -1,9 +1,6 @@
 ### 4장
 - [ ] [useState 에러](useState-에러)
 
-### 12장 DevOps
-> https://github.com/ChoDragon9/posts/wiki/DevOps
-
 ### 10장 도서 리뷰
 - [ ] [심플 소프트웨어](심플-소프트웨어)
 - [ ] [생각정리스피치](생각정리스피치)
