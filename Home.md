@@ -26,3 +26,4 @@
 - https://developer.chrome.com/blog/new-in-webgpu-115/
 - https://developer.chrome.com/blog/compute-pressure-origin-trial-2/
 - https://developer.chrome.com/blog/soft-navigations-experiment/
+- https://developer.chrome.com/docs/privacy-sandbox/fedcm/
