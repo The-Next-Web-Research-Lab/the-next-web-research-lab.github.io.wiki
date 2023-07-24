@@ -15,7 +15,7 @@
 - [ ] [스토리북 스냅샷 테스트](스토리북-스냅샷-테스트)
 
 ## 작성 예정
-- [면접관 가이드](면접관-가이드)
+- [ ] [면접관 가이드](면접관-가이드)
 - https://web.dev/6-css-snippets-every-front-end-developer-should-know-in-2023/
 
 ## 선행개발 리서치 TODO
