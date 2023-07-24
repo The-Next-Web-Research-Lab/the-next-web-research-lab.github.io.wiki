@@ -1,12 +1,6 @@
 ### 0장 자바스크립트 => 프로그래밍 언어
 > https://github.com/ChoDragon9/posts/wiki/%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%ACn%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC#typescript
 
-### 프로젝트 관리
-- [ ] [신호등-모델](신호등-모델)
-- [ ] [Dockerfile 명령어](Dockerfile-명령어)
-- [ ] [UI 라이브러리 선택 기준](UI-라이브러리-선택-기준)
-- [ ] [Webpack Concept](Webpack-Concept)
-
 ### 9장
 - [웹펙 성능 개선 포인트](웹펙-성능-개선-포인트)
 
