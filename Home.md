@@ -1,8 +1,3 @@
-### 11장 면접관 가이드
-- [ ] [면접 합격 여부 판단하기](면접-합격-여부-판단하기)
-
----
-
 # 새로 리서치 후 작성할 컨텐츠
 - https://web.dev/6-css-snippets-every-front-end-developer-should-know-in-2023/
 
