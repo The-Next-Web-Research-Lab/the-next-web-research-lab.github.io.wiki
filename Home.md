@@ -23,6 +23,9 @@
 ## AI 사이트
 - https://www.autodraw.com/
 
+## 게임
+- https://www.emanueleferonato.com/category/javascript/
+
 ## 사이트 추가 후 체크 리스트
 - [ ] 검색 엔진 최적화
   - [ ] 웹 사이트 주소로 sitemap.xml 파일을 볼 수 있어야함
