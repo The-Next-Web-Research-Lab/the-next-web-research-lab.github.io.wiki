@@ -4,10 +4,6 @@
 - [성과 관리 방법](성과-관리-방법)
 - [면접 문제](면접-문제)
 
-## 생각정리
-### 검색엔진 최적화 SEO
-> https://developers.google.com/search/docs/crawling-indexing?hl=ko
-
 # 새로 리서치 후 작성할 컨텐츠
 - https://web.dev/6-css-snippets-every-front-end-developer-should-know-in-2023/
 
