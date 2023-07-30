@@ -33,7 +33,7 @@
 1. 카카오 i 오픈빌더
 1. 카카오톡 롯데시네마 영화예매
 1. Universal Web Application: CCTV 웹 뷰어 플랫폼
-1  KIND Framework: 전사 프레임워크 개발
+1. KIND Framework: 전사 프레임워크 개발
 1. PnP 2.0 Mobile: 안드로이드 플랫폼 하이브리드 앱 개발
 1. [Pilot Project] 두바이 항만 운영사인 DP World Lane 관리 시스템 수주 프로젝트
 1. [Kind Framework POC][방산용 드론 시뮬레이션]
