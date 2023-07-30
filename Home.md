@@ -2,9 +2,7 @@
 
 ## 실용주의
 - [성과 관리 방법](성과-관리-방법)
-
-### 면접 문제 추가
-> https://github.com/ChoDragon9/resume/blob/master/FE%20%EB%A9%B4%EC%A0%91%20%EB%AC%B8%EC%A0%9C%20%EC%A0%95%EB%A6%AC.md
+- [면접 문제](면접-문제)
 
 ## 생각정리
 ### 검색엔진 최적화 SEO
