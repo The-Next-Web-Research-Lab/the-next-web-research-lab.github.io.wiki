@@ -3,6 +3,13 @@
 ## 선행개발
 > 근 미래에 웹 표준이 될 기술을 담았습니다.
 
+- https://web.dev/6-css-snippets-every-front-end-developer-should-know-in-2023/
+- https://developer.chrome.com/tags/origin-trials/
+- https://developer.chrome.com/blog/new-in-webgpu-115/
+- https://developer.chrome.com/blog/compute-pressure-origin-trial-2/
+- https://developer.chrome.com/blog/soft-navigations-experiment/
+- https://developer.chrome.com/docs/privacy-sandbox/fedcm/
+
 ## 실용주의 프런트엔드
 > 시니어 프런트엔드 개발자가 되는 과정에서 중요한 노하우를 담았습니다.
 
@@ -11,16 +18,6 @@
 
 ## 생각정리
 > 10년간 20개 이상의 서비스를 개발하며 생긴 경험과 생각을 담았습니다.
-
-# 새로 리서치 후 작성할 컨텐츠
-- https://web.dev/6-css-snippets-every-front-end-developer-should-know-in-2023/
-
-## 선행개발 리서치 TODO
-- https://developer.chrome.com/tags/origin-trials/
-- https://developer.chrome.com/blog/new-in-webgpu-115/
-- https://developer.chrome.com/blog/compute-pressure-origin-trial-2/
-- https://developer.chrome.com/blog/soft-navigations-experiment/
-- https://developer.chrome.com/docs/privacy-sandbox/fedcm/
 
 
 ---
