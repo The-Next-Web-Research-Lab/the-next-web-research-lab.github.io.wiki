@@ -10,9 +10,6 @@
 ### 검색엔진 최적화 SEO
 > https://developers.google.com/search/docs/crawling-indexing?hl=ko
 
-## 커리큘럼
-> https://github.com/frameworkless-movement/awesome-frameworkless#javascript
-
 # 새로 리서치 후 작성할 컨텐츠
 - https://web.dev/6-css-snippets-every-front-end-developer-should-know-in-2023/
 
@@ -26,7 +23,12 @@
 
 ---
 
-## AI 사이트
+
+## 참고 사이트
+### 자바스크립트
+- https://github.com/frameworkless-movement/awesome-frameworkless#javascript
+
+### AI 
 - https://www.autodraw.com/
 
 ## 사이트 추가 후 체크 리스트
