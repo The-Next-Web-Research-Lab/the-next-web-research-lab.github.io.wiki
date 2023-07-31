@@ -2,9 +2,10 @@
 
 ## 선행개발
 > 근 미래에 웹 표준이 될 기술을 담았습니다.
+> - https://developer.chrome.com/tags/origin-trials/
 
 - https://web.dev/6-css-snippets-every-front-end-developer-should-know-in-2023/
-- https://developer.chrome.com/tags/origin-trials/
+
 - https://developer.chrome.com/blog/new-in-webgpu-115/
 - https://developer.chrome.com/blog/compute-pressure-origin-trial-2/
 - https://developer.chrome.com/blog/soft-navigations-experiment/
