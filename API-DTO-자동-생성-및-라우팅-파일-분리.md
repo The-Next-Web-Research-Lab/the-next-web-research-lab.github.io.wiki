@@ -1,0 +1,3 @@
+- swagger-typescript-api와 dts-bundle-generator 사용 후 TS와 Declaration File 문법 보정
+  - export declare namespace 제거: TS에서 미사용
+  - export declare type ⇒ export type
