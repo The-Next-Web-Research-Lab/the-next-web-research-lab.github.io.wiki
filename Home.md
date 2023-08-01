@@ -6,6 +6,7 @@
 > 근 미래에 웹 표준이 될 기술을 담았습니다.
 > - https://developer.chrome.com/tags/origin-trials/
 
+- [Scheduler](Scheduler)
 - [WebGPU](WebGPU)
 - [Compute Pressure API](Compute-Pressure-API)
 - [Soft Navigations](Soft-Navigations)
