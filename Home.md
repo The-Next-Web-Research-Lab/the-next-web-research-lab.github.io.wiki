@@ -3,8 +3,7 @@
 - [리디자인](리디자인)
 
 ## 독학캠프
-> 참고자료
-> - https://microsoft.github.io/frontend-bootcamp/
+> https://github.com/The-Next-Web-Research-Lab/doghag-camp
 
 ## 선행개발
 > 근 미래에 웹 표준이 될 기술을 담았습니다.
