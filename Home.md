@@ -6,7 +6,7 @@
 
 - [WebGPU](WebGPU)
 - [Compute Pressure API](Compute-Pressure-API)
-- [Soft-Navigations](Soft-Navigations)
+- [Soft Navigations](Soft-Navigations)
 
 ## 실용주의 프런트엔드
 > 시니어 프런트엔드 개발자가 되는 과정에서 중요한 노하우를 담았습니다.
