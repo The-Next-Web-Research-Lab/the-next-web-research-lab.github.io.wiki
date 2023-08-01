@@ -17,27 +17,6 @@
 ## 생각정리
 > 10년간 20개 이상의 서비스를 개발하며 생긴 경험과 생각을 담았습니다.
 
-1. 사이어티
-1. Pharus - Synthetic Monitoring
-1. WPM - RUM
-1. Admin UI Component
-1. 성능 개선 가이드 문서
-1. 사내 NPM 저장소
-1. 브라우저 점유율 리포트
-1. Chrome 업데이트 추적
-1. Agent 라이브러리
-1. 카카오톡 비즈니스폼
-1. 토로스 클라우드
-1. 카카오 i 오픈빌더
-1. 카카오톡 롯데시네마 영화예매
-1. Universal Web Application: CCTV 웹 뷰어 플랫폼
-1. KIND Framework: 전사 프레임워크 개발
-1. PnP 2.0 Mobile: 안드로이드 플랫폼 하이브리드 앱 개발
-1. [Pilot Project] 두바이 항만 운영사인 DP World Lane 관리 시스템 수주 프로젝트
-1. [Kind Framework POC][방산용 드론 시뮬레이션]
-1. [Kind Framework POC][Vision 알고리즘 People Counting 뷰어 개발]
-1. [Kind Framework POC][촬영용 드론 CubeCopter 시뮬레이션]
-
 ---
 
 
