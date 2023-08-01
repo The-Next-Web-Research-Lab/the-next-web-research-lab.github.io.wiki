@@ -4,8 +4,6 @@
 > 근 미래에 웹 표준이 될 기술을 담았습니다.
 > - https://developer.chrome.com/tags/origin-trials/
 
-- https://web.dev/6-css-snippets-every-front-end-developer-should-know-in-2023/
-
 - https://developer.chrome.com/blog/new-in-webgpu-115/
 - https://developer.chrome.com/blog/compute-pressure-origin-trial-2/
 - https://developer.chrome.com/blog/soft-navigations-experiment/
@@ -45,8 +43,9 @@
 
 
 ## 참고 사이트
-### 자바스크립트
+### 언어
 - https://github.com/frameworkless-movement/awesome-frameworkless#javascript
+- https://web.dev/6-css-snippets-every-front-end-developer-should-know-in-2023/
 
 ### AI 
 - https://www.autodraw.com/
