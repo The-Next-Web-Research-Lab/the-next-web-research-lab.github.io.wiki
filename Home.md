@@ -10,6 +10,7 @@
 > - https://developer.chrome.com/tags/origin-trials/
 
 - [Scheduler](Scheduler)
+- [Client Hints](Client-Hints)
 - [WebGPU](WebGPU)
 - [Compute Pressure API](Compute-Pressure-API)
 - [Soft Navigations](Soft-Navigations)
