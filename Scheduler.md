@@ -1,4 +1,4 @@
-Prioritized Task Scheduling API](https://developer.mozilla.org/en-US/docs/Web/API/Prioritized_Task_Scheduling_API)
+> - [Prioritized Task Scheduling API](https://developer.mozilla.org/en-US/docs/Web/API/Prioritized_Task_Scheduling_API)
 > - https://github.com/WICG/scheduling-apis/blob/main/explainers/prioritized-post-task.md
 
 > [setImmediate](https://developer.mozilla.org/en-US/docs/Web/API/Window/setImmediate) 스펙도 `setTimeout`으로 처리하는 것보다 더 빠른 성능 내도록 설계되었지만 해당 스펙은 2011에 MS 직원 2명의 발의했고 Edge에서만 잠깐 지원되었음. core-js에 polyfill로 구현됨
