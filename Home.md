@@ -2,11 +2,6 @@
 
 - [리디자인](리디자인)
 
-- [ ] 깃헙 위키
-- [ ] 공식 블로그
-- [ ] 네이버 블로그
-- [ ] 티스토리 블로그
-
 ## 독학캠프
 > https://github.com/The-Next-Web-Research-Lab/doghag-camp
 
