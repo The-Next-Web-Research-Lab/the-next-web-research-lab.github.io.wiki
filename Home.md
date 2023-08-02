@@ -23,8 +23,6 @@
   - 커밋 로그 https://udacity.github.io/git-styleguide/
 - [면접 문제](면접-문제)
 - [성능 최적화 방법](성능-최적화-방법)
-- 자기 관리
-  - [스트레스 관리](스트레스-관리)
 - "유용한 웹 서비스" 카테고리 추가
   - https://github.com/ChoDragon9/posts/wiki/%EC%B0%B8%EA%B3%A0%EC%82%AC%EC%9D%B4%ED%8A%B8#%EA%B7%B8%EB%A6%BC-%EA%B7%B8%EB%A6%AC%EA%B8%B0-%ED%88%B4
   - https://github.com/ChoDragon9/posts/wiki/%EC%B0%B8%EA%B3%A0%EC%82%AC%EC%9D%B4%ED%8A%B8#%EC%9C%A0%EC%9A%A9%ED%95%9C-%EC%84%9C%EB%B9%84%EC%8A%A4
