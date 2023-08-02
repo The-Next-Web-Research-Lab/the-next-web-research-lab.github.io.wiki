@@ -6,9 +6,6 @@
 - [ ] 공식 블로그
 - [ ] 네이버 블로그
 - [ ] 티스토리 블로그
-- [ ] 실용주의 프런트엔드 내용 수정
-- [ ] 블로그 소개 수정
-- [ ] 생각정리 => 경험정리
 
 ## 독학캠프
 > https://github.com/The-Next-Web-Research-Lab/doghag-camp
