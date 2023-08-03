@@ -9,7 +9,7 @@
 > 근 미래에 웹 표준이 될 기술을 담았습니다.
 > - https://developer.chrome.com/tags/origin-trials/
 
-- [Scheduling API](Scheduling-API)
+- (진행 중) [Scheduling API](Scheduling-API)
 - [Client Hints](Client-Hints)
 - [WebGPU](WebGPU)
 - [Compute Pressure API](Compute-Pressure-API)
