@@ -1,13 +1,6 @@
 > - [Prioritized Task Scheduling API](https://developer.mozilla.org/en-US/docs/Web/API/Prioritized_Task_Scheduling_API)
 > - https://github.com/WICG/scheduling-apis/blob/main/explainers/prioritized-post-task.md
 
-> [setImmediate](https://developer.mozilla.org/en-US/docs/Web/API/Window/setImmediate) 스펙도 `setTimeout`으로 처리하는 것보다 더 빠른 성능 내도록 설계되었지만 해당 스펙은 2011에 MS 직원 2명의 발의했고 Edge에서만 잠깐 지원되었음. core-js에 polyfill로 구현됨
-
-- MVP API인 postTask API는 inter-frame의 사용자가 지정할 수 있는 task queue인 scheduler task queue가 생긴 것에 의미가 있음
-- MVP API 다음 스펙인 비동기 요청의 우선순위, 써드파티 라이브러리 컨트롤, DOM 조작 우선순위 등과 같은 스펙이 도입되면 좀 더 유용할듯
-
----
-
 ## 모티브: 메인 스레드 경합
 애플리케이션은 페이지 로드 중이나 사용자 조작 등 다양한 포인트에서 메인 스레드 경합이 발생할 수 있습니다.
 이 현상은 응답성과 지연 측면에서 사용자 경험에 악영향을 미칠 수 있습니다.
