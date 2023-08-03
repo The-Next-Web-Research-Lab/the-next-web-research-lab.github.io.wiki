@@ -29,3 +29,9 @@
 어플리케이션은 메인 스레이와 경쟁하는 First-Party, First-Party 라이브러리, Third-Party 및 프레임워크 스크립트로 구성될 수 있습니다. 동시에 브라우저는 `fetch()` 및 가비지 컬렉션과 같은 메인 스레드에서 실행할 테스크도 가지고 있습니다.
 
 공유된 우선순위 개념을 갖는 것은 브라우저가 더 나은 스케줄링 결정을 내리는 데 도움이 되고, 이는 다시 사용자 경험을 향상시키는 데 도움이 될 수 있습니다. 이 문제를 해결하기 위해 [우선순위 작업 스케줄링 API](https://github.com/WICG/scheduling-apis/blob/main/explainers/prioritized-post-task.md)를 추가할 것을 제안합니다.
+
+### 2. 서로 다른 스케줄링 API 집합
+스크립트 청크를 스케줄링해야 함에도 불구하고 플랫폼에는 이를 위한 통합 API가 부족합니다.
+개발자는 작업을 스케줄링할 때 setTimeout, postMessage, requestAnimationFrame 또는 requestIdelCallback을 선택할 수 있습니다.
+
+이러한 상이한 스케줄링 API 집합은 개발자가 스케줄링 코드를 작성하는 것을 더욱 어렵게 하며, 이를 위해서는 브라우저의 이벤트 루프에 대한 전문 지식이 필요합니다. 통합된 네이티브 스케줄링 API(`schedular.postTask()`)를 생성하면 이를 완화할 수 있습니다.
