@@ -1,6 +1,8 @@
 > - [Prioritized Task Scheduling API](https://developer.mozilla.org/en-US/docs/Web/API/Prioritized_Task_Scheduling_API)
-> - https://github.com/WICG/scheduling-apis/blob/main/explainers/prioritized-post-task.md
 
+
+# 스케줄링 API
+> https://github.com/WICG/scheduling-apis/blob/main/explainers/prioritized-post-task.md
 ## 모티브: 메인 스레드 경합
 애플리케이션은 페이지 로드 중이나 사용자 조작 등 다양한 포인트에서 메인 스레드 경합이 발생할 수 있습니다.
 이 현상은 응답성과 지연 측면에서 사용자 경험에 악영향을 미칠 수 있습니다.
