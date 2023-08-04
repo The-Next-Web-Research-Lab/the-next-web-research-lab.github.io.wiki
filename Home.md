@@ -4,7 +4,6 @@
 
 ## 진행 중
 - 8/3~4 (진행 중) [Scheduling API](Scheduling-API)
-- 8/4 (경험 정리) [육각형 프로필 만들기](육각형-프로필-만들기)
 
 ## 독학캠프
 > https://github.com/The-Next-Web-Research-Lab/doghag-camp
