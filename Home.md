@@ -9,11 +9,11 @@
 > 근 미래에 웹 표준이 될 기술을 담았습니다.
 > - https://developer.chrome.com/tags/origin-trials/
 
-- (진행 중) [Scheduling API](Scheduling-API)
-- [Client Hints](Client-Hints)
-- [WebGPU](WebGPU)
-- [Compute Pressure API](Compute-Pressure-API)
-- [Soft Navigations](Soft-Navigations)
+- 8/3~4 (진행 중) [Scheduling API](Scheduling-API)
+- 8/7~10 [Client Hints](Client-Hints)
+- 8/14~18 [WebGPU](WebGPU)
+- 8/21~25 [Compute Pressure API](Compute-Pressure-API)
+- 8/28~9/1 [Soft Navigations](Soft-Navigations)
 
 ## 실용주의 프런트엔드
 > 시니어 프런트엔드 개발자가 되는 과정에서 중요한 노하우를 담았습니다.
