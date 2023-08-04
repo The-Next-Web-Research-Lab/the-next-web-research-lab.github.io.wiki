@@ -10,3 +10,9 @@ https://developer.mozilla.org/en-US/docs/Web/API/Prioritized_Task_Scheduling_API
 API는 Promise 기반이며 작업 우선 순위를 설정 및 변경하고, 스케줄러에 추가되는 작업을 지연하고, 작업을 중단하고, 우선 순위 변경 및 중단 이벤트를 모니터링하는 기능을 지원합니다.
 
 이 페이지에는 다른 API 사양에 정의되었지만 작업 예약과 매우 밀접하게 관련된 navigator.scheduling.isInputPending() 메서드에 대한 정보도 포함되어 있습니다.  이 방법을 사용하면 이벤트 대기열에 대기 중인 입력 이벤트가 있는지 확인할 수 있으므로 작업 대기열을 효율적으로 처리하고 필요할 때만 기본 스레드에 양보합니다.
+
+## 컨셉과 사용법
+### 우선 순위가 지정된 작업 일정
+Prioritized Task Scheduling API는 전역 개체의 스케줄러 속성을 사용하여 window및 worker threads 모두에서 사용할 수 있습니다.
+
+주요 API 메서드는 Scheduler.postTask()로, 콜백 함수("태스크")를 받아 함수의 반환 값으로 resolve하거나 오류와 함께 reject하는 Promise을 반환합니다.
