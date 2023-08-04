@@ -2,6 +2,10 @@
 
 - [리디자인](리디자인)
 
+## 진행 중
+- 8/3~4 (진행 중) [Scheduling API](Scheduling-API)
+- 8/4 (경험 정리) [육각형 프로필 만들기](육각형-프로필-만들기)
+
 ## 독학캠프
 > https://github.com/The-Next-Web-Research-Lab/doghag-camp
 
@@ -9,7 +13,6 @@
 > 근 미래에 웹 표준이 될 기술을 담았습니다.
 > - https://developer.chrome.com/tags/origin-trials/
 
-- 8/3~4 (진행 중) [Scheduling API](Scheduling-API)
 - 8/7~10 [Client Hints](Client-Hints)
 - 8/14~18 [WebGPU](WebGPU)
 - 8/21~25 [Compute Pressure API](Compute-Pressure-API)
@@ -32,7 +35,6 @@
 > 10년간 20개 이상의 서비스를 개발하며 생긴 경험과 생각을 담았습니다.
 > - [프로젝트 리스트](https://github.com/ChoDragon9/resume/blob/master/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.md)
 
-- 8/4 (초안) [육각형 프로필 만들기](육각형-프로필-만들기)
 - 8/8  [API DTO 자동 생성 및 라우팅 파일 분리](API-DTO-자동-생성-및-라우팅-파일-분리)
 - 8/10 [버저닝 API DTO의 버전 변경 자동화](버저닝-API-DTO의-버전-변경-자동화)
 - 8/15 [이미지 에셋 컴포넌트 생성 모듈](이미지-에셋-컴포넌트-생성-모듈)
