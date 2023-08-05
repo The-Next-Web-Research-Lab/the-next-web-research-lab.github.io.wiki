@@ -11,6 +11,7 @@
 ## 선행개발
 > 근 미래에 웹 표준이 될 기술을 담았습니다.
 > - https://developer.chrome.com/tags/origin-trials/
+> - https://developer.mozilla.org/ko/docs/Web/API
 
 - 8/7~10 [Client Hints](Client-Hints)
 - 8/14~18 [WebGPU](WebGPU)
