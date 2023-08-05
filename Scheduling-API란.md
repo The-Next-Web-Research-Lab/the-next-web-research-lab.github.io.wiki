@@ -369,3 +369,8 @@ if ("scheduler" in this) {
 ```
 Error: AbortError: signal is aborted without reason.
 ```
+
+### 작업 지연
+`postTask()`의 `options.deplay` 파라미터에 정수 밀리초를 지정하여 작업을 지연시킬 수 있습니다. 이렇게 하면 `setTimeout()`를 사용하여 생성될 수 있는 것처럼 시간 초과 시에 작업이 우선 순위 큐에 효과적으로 추가됩니다. `delay`은 작업이 스케줄러에 추가되기 전까지의 최소 시간입니다. 시간이 더 길 수도 있습니다.
+
+아래 코드는 지연과 함께 (화살표 함수로) 추가된 두 가지 작업을 보여줍니다.
