@@ -18,3 +18,7 @@ Prioritized Task Scheduling API는 전역 개체의 `scheduler` 속성을 사용
 주요 API 메서드는 [`Scheduler.postTask()`](https://developer.mozilla.org/en-US/docs/Web/API/Scheduler/postTask)로, 콜백 함수("태스크")를 받아 함수의 반환 값으로 resolve하거나 오류와 함께 reject하는 promise을 반환합니다.
 
 API의 가장 간단한 형태는 아래와 같습니다. 그러면 우선 순위가 고정되어 있고 중단할 수 없는 기본 우선 순위 [`user-visible`](https://developer.mozilla.org/en-US/docs/Web/API/Prioritized_Task_Scheduling_API#user-visible)이 생성됩니다.
+
+```js
+const promise = scheduler.postTask(myTask);
+```
