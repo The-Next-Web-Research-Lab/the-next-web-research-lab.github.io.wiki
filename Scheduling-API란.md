@@ -90,3 +90,10 @@ scheduler
 우선순위가 `options.priority`로 설정되어 있지 않은 경우 또는 [`TaskSignal`](https://developer.mozilla.org/en-US/docs/Web/API/TaskSignal)을 `options.signal`에 전달함으로써 우선순위가 설정되어 있지 않은 경우는 기본적으로 `user-visible`이 됩니다(정의상 불변합니다).
 
 중단할 필요가 있는 작업에서는 `options.signal`을 [`TaskSignal`](https://developer.mozilla.org/en-US/docs/Web/API/TaskSignal) 또는 [`AbortSignal`](https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal) 중 하나로 설정해야 한다는 점에 주의하십시오. 단 불변의 우선순위를 가진 작업의 경우 [`AbortSignal`](https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal)은 신호를 사용하여 작업 우선순위를 변경할 수 없음을 보다 명확하게 보여줍니다.
+
+### isInputPending()
+`isInputPending()` API는 작업 실행을 돕기 위한 것으로, 사용자가 임의의 간격으로 앱과 상호 작용하려고 할 때만 메인 스레드를 양보하여 작업 실행자를 더 효율적으로 만들 수 있습니다.
+
+예를 들어 이것이 무엇을 의미하는지 설명해 보겠습니다. 우선순위가 거의 같은 여러 작업이 있을 경우 유지 보수, 디버깅 및 기타 여러 가지 이유를 지원하기 위해 별도의 기능으로 분해하는 것이 좋습니다.
+
+예:
