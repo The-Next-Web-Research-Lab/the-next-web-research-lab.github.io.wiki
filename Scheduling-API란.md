@@ -61,3 +61,8 @@ scheduler
   .then((taskResult) => console.log(`${taskResult}`)) // Log the task result
   .catch((error) => console.error(`Error: ${error}`)); // Log any errors
 ```
+
+### 작업 우선 순위
+예약된 작업은 스케줄러 대기열에 추가된 순서에 따라 우선 순위로 실행됩니다.
+
+아래에 나열된 세 가지 우선 순위(가장 높은 순서에서 가장 낮은 순서로 나열됨)는 다음과 같습니다:
