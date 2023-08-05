@@ -15,4 +15,4 @@ API는 Promise 기반이며 작업 우선 순위를 설정 및 변경하고, 스
 ### 우선 순위가 지정된 작업 일정
 Prioritized Task Scheduling API는 전역 개체의 `scheduler` 속성을 사용하여 window및 worker threads 모두에서 사용할 수 있습니다.
 
-주요 API 메서드는 ['Scheduler.postTask()'](https://developer.mozilla.org/en-US/docs/Web/API/Scheduler/postTask)로, 콜백 함수("태스크")를 받아 함수의 반환 값으로 resolve하거나 오류와 함께 reject하는 Promise을 반환합니다.
+주요 API 메서드는 [`Scheduler.postTask()`](https://developer.mozilla.org/en-US/docs/Web/API/Scheduler/postTask)로, 콜백 함수("태스크")를 받아 함수의 반환 값으로 resolve하거나 오류와 함께 reject하는 Promise을 반환합니다.
