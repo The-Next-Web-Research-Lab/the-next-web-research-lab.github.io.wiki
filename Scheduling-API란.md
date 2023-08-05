@@ -140,3 +140,23 @@ async function main() {
 ```
 
 이렇게 하면 메인 스레드 블록킹 문제에 도움이 되지만 사용자가 페이지와 상호 작용하려고 할 때만 `navigator.scheduling.isInputPending()`를 사용하여 `yield()` function를 실행 할 수 있습니다.
+
+```js
+async function main() {
+  // Create an array of functions to run
+  const tasks = [a, b, c, d, e];
+
+  while (tasks.length > 0) {
+    // Yield to a pending user input
+    if (navigator.scheduling.isInputPending()) {
+      await yield();
+    } else {
+      // Shift the first task off the tasks array
+      const task = tasks.shift();
+
+      // Run the task
+      task();
+    }
+  }
+}
+```
