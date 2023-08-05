@@ -187,3 +187,14 @@ async function main() {
 
 `Window.scheduler`<br />
 이 속성을 `Scheduler.postTask()` 메서드를 사용하기 위한 엔트리 포인트입니다. 이것은  `WorkerGlobalScope`와 `Window`에 내장되어 있으며, 대부분의 스코프에서 `this`를 통해 `Scheduler` 인스턴스를 사용할 수 있게 되었습니다.
+
+## 테스크 스케줄링 예제
+아래의 예에서는 `mylog()`를 사용해 텍스트 영역에 적습니다. 로그 영역과 메서드 코드는 일반적으로 더 관련성이 높은 코드에서 주의를 기울지이 않도록 숨깁니다.
+
+```js
+// hidden logger code - simplifies example
+let log = document.getElementById("log");
+function mylog(text) {
+  log.textContent += `${text}\n`;
+}
+```
