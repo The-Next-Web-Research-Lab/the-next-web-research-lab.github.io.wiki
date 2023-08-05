@@ -84,3 +84,5 @@ scheduler
 태스크 우선순위는 [`Scheduler.postTask()`](https://developer.mozilla.org/en-US/docs/Web/API/Scheduler/postTask)로 전달되는 인수에 따라 스태틱(불변) 또는 다이내믹(변경 가능)으로 설정할 수 있습니다.
 
 `options.priority` 인수에 값이 지정되어 있는 경우 작업 우선순위는 불변입니다. 지정된 값은 작업 우선순위에 사용되며 변경할 수 없습니다.
+
+우선순위는 `options.signal` 인수에 `options.priority`가 전달되고 `TaskSignal`이 설정되지 않는 경우에만 변경 가능합니다. 이 경우 작업은 `signal` priority로부터 초기 priority를 취득한 다음 신호와 관련된 컨트롤러상에서 `TaskController.setPriority()`을 호출하여 우선순위를 변경할 수 있습니다.
