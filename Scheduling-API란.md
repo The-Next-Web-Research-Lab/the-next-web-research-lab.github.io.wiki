@@ -307,3 +307,5 @@ background 2
 태스크 우선 순위는 또한 선택적인 두 번째 인수에서 `postTask()`로 전달된 `TaskSignal`로부터 그들의 초기 값을 가져올 수 있습니다. 이러한 방식으로 설정되면, 태스크 우선 순위는 신호와 연관된 컨트롤러를 사용하여 변경될 수 있습니다.
 
 > 참고: 신호를 사용하여 작업 우선 순위를 설정하고 변경하는 것은 `postTask()`에 대한 `options.priority` 인자가 설정되지 않은 경우와 `options.signal`가 `TaskSignal`인 경우 (`AbortSignal`가 아닌 경우)에만 작동합니다.
+
+아래 코드는 먼저 `TaskController`에서 신호의 초기 우선 순위를 `user-blocking`로 설정하여 `TaskController() constructor`를 생성하는 방법을 보여줍니다.
