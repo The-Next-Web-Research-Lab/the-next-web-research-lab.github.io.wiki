@@ -246,3 +246,25 @@ async function runTask2() {
 }
 runTask2();
 ```
+
+경우에 따라 완료될 때까지 전혀 기다릴 필요가 없을 수도 있습니다. 여기에 있는 많은  예제는 단순하게 작업이 실행될 때 결과를 기록합니다.
+
+```js
+// A function that defines a task
+function mytask3() {
+  mylog("Task 3: user-visible");
+}
+
+if ("scheduler" in this) {
+  // Post task and log result when it runs
+  scheduler.postTask(mytask3);
+}
+```
+
+아래 로그의 위의 세 가지 작업의 출력을 보여줍니다. 작업이 실행되는 순서는 우선 순위, 그리고 선언 순서에 따라 달라집니다.
+
+```
+Task 2: user-blocking
+Task 1: user-visible
+Task 3: user-visible
+```
