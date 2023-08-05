@@ -34,4 +34,4 @@ scheduler
   .catch((error) => console.error(`Error: ${error}`));
 ```
 
-다음과 같이 `await`/`async`를 사용하여 동일한 작업이 대기될 수 있습니다.(참고: 이 작업은 즉시 호출 함수식(IIFE)에서 실행됩니다):
+다음과 같이 `await`/`async`를 사용하여 동일한 작업이 대기될 수 있습니다.(참고: 이 작업은 [즉시 호출 함수식(IIFE)](https://developer.mozilla.org/en-US/docs/Glossary/IIFE)에서 실행됩니다):
