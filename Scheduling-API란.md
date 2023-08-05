@@ -311,3 +311,8 @@ background 2
 아래 코드는 먼저 `TaskController`에서 신호의 초기 우선 순위를 `user-blocking`로 설정하여 `TaskController() constructor`를 생성하는 방법을 보여줍니다.
 
 그런 다음 코드는 컨트롤러의 신호에 이벤트 수신기를 추가하기 위해 `addEventListener()`를 사용합니다(이벤트 핸들러를 추가하기 위해 `TaskSignal.onprioritychange` 속성을 사용할 수 있음). 이벤트 핸들러는 이벤트에 대한 `previousPriority`를 사용하여 원래 우선 순위를 얻고 이벤트 대상에 대한 `TaskSignal.priority`를 사용하여 새로운/현재 우선 순위를 얻습니다.
+
+그런 다음 작업이 게시되어 신호를 전달한 다음 컨트롤러에서 `TaskController.setPriority()`를 호출하여 우선순위를 `background`로 즉시 변경합니다.
+
+```js
+```
