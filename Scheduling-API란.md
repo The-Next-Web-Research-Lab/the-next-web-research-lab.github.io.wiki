@@ -275,5 +275,18 @@ Task 3: user-visible
 아래에는 세 가지 작업으로 구성된 두 그룹을 보여줍니다. 마지막 작업은 기본 우선 순위를 가집니다. 실행 시 각 작업은 단순히 예상된 순서를 기록합니다(실행 순서를 표시할 필요가 없기 때문에 결과를 기다리고 있지 않습니다).
 
 ```js
+if ("scheduler" in this) {
+  // three tasks, in reverse order of priority
+  scheduler.postTask(() => mylog("background 1"), { priority: "background" });
+  scheduler.postTask(() => mylog("user-visible 1"), { priority: "user-visible" });
+  scheduler.postTask(() => mylog("user-blocking 1"), { priority: "user-blocking" });
 
+  // three more tasks, in reverse order of priority
+  scheduler.postTask(() => mylog("background 2"), { priority: "background" });
+  scheduler.postTask(() => mylog("user-visible 2"), { priority: "user-visible" });
+  scheduler.postTask(() => mylog("user-blocking 2"), { priority: "user-blocking" });
+
+  // Task with default priority: user-visible
+  scheduler.postTask(() => mylog("user-visible 3 (default)"));
+}
 ```
