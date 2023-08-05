@@ -51,5 +51,5 @@ scheduler
 기본 동작을 변경하려면 `postTask()` 메서드에 옵션 객체를 지정할 수도 있습니다. 옵션은 다음과 같습니다:
 
 - `priority` 변경 불가능한 특정 우선 순위를 지정할 수 있습니다. 한 번 설정하면 우선 순위를 변경할 수 없습니다.
-- `signal` 
+- `signal` 이를 통해 [`TaskSignal`](https://developer.mozilla.org/en-US/docs/Web/API/TaskSignal) 또는 [`AbortSignal`](https://developer.mozilla.org/en-US/docs/Web/API/AbortSignal) 중 하나인 신호를 지정할 수 있습니다. 신호는 컨트롤러와 연결되어 있으며, 이는 작업을 중단하는 데 사용될 수 있습니다. [작업이 변경 가능](https://developer.mozilla.org/en-US/docs/Web/API/Prioritized_Task_Scheduling_API#mutable_and_immutable_task_priority)한 경우 [`TaskSignal`](https://developer.mozilla.org/en-US/docs/Web/API/TaskSignal)를 사용하여 작업 우선 순위를 설정하고 변경할 수도 있습니다.
 - `delay` 이렇게 하면 작업이 스케줄링에 추가되기 전의 지연 시간(밀리초)을 지정할 수 있습니다.
