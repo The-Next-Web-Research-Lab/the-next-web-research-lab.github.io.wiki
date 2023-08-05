@@ -178,3 +178,5 @@ async function main() {
 
 `TaskPriorityChangeEvent`<br />
 작업 우선 순위가 병결될 때 전송되는 `prioritychange` 이벤트의 인터페이스입니다.
+
+> 참고: 작업 우선 순위를 변경할 필요가 없는 경우 `TaskController` 및 `TaskSignal` 대신 `AbortController` 및 관련 `AbortSignal`를 사용할 수 있습니다.
