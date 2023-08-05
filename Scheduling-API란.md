@@ -198,3 +198,22 @@ function mylog(text) {
   log.textContent += `${text}\n`;
 }
 ```
+
+### 기능 체크
+현재 스코프에 노출된 global `this`에서 `scheduler` 속성을 테스트하여 우선 순위 작업 스케줄링이 지원되는지 확인합니다.
+
+API가 이 브라우저에서 지원되는 경우 아래 코드는 "Feature: Supported"을 출력합니다.
+
+```js
+// Check that feature is supported
+if ("scheduler" in this) {
+  mylog("Feature: Supported");
+} else {
+  mylog("Feature: NOT Supported");
+}
+```
+
+### 기본 사용법
+태스크는 `Scheduler.postTask()`를 사용하여 게시되며, 첫 번째 인수에서 콜백 함수(태스크)를 지정하고, 태스크 우선 순위, 지연을 지정하는 데 사용될 수 있는 선택적인 두 번째 인수를 사용합니다. 메소드는 콜백 함수의 반환 값으로 해결되는 Promise를 반환하거나, 중단 오류 또는 함수에 던져진 오류 중 하나로 거부합니다.
+
+promise를 반환하기 때문에 `Scheduler.postTask()`은 다른 promise과 채인으로 연결될 수 있습니다. 아래에서는 `then`을 사용하여 해결할 promise을 기다리는 방법을 보여줍니다. 이것은 기본 우선 순위(`user-visible`)를 사용합니다.
