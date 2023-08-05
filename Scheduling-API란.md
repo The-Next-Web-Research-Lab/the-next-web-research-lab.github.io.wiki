@@ -343,3 +343,23 @@ Task 1
 ```
 
 ### 작업 취소
+`TaskController` 및 `AbortController`를 사용하여 정확히 같은 방식으로 작업을 중단할 수 있습니다. 유일한 차이점은 작업 우선 순위도 설정하려면 `TaskController`를 사용해야 한다는 것입니다.
+
+아래 코드는 컨트롤러를 생성하고 해당 신호를 작업에 전달합니다. 그러면 작업이 즉시 중단됩니다. 그러면 `AbortError`와 함께 promise가 거부되고 `catch` 블록에 걸려 기록됩니다. 또한 `TaskSignal` 또는 `AbortSignal`에서 발생한 `abort` 이벤트를 듣고 중단을 기록할 수도 있습니다.
+
+```js
+if ("scheduler" in this) {
+  // Declare a TaskController with default priority
+  const abortTaskController = new TaskController();
+  // Post task passing the controller's signal
+  scheduler
+    .postTask(() => mylog("Task executing"), {
+       signal: abortTaskController.signal,
+    })
+    .then((taskResult) => mylog(`${taskResult}`))
+    .catch((error) => mylog(`Error: ${error}`);
+
+  // Abort the task
+  abortTaskController.abort();
+}
+```
