@@ -363,3 +363,9 @@ if ("scheduler" in this) {
   abortTaskController.abort();
 }
 ```
+
+아래 로그에는 중단된 작업이 표시됩니다.
+
+```
+Error: AbortError: signal is aborted without reason.
+```
