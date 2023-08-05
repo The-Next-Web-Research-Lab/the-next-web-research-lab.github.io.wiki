@@ -393,3 +393,7 @@ if ("scheduler" in this) {
 Next task should complete in about 2000ms
 Task delayed by 2000ms
 ```
+
+## 브라우저 지원 범위
+- Chrome / Edge / Opera 에서 지원. Firefox / Safari에서 미지원.
+- [Browser compatibility](https://developer.mozilla.org/en-US/docs/Web/API/Prioritized_Task_Scheduling_API#browser_compatibility)
