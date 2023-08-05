@@ -162,3 +162,7 @@ async function main() {
 ```
 
 이를 통해 사용자가 페이지와 적극적으로 상호 작용하고 있을 때 메인 스레드를 차단하는 것을 피할 수 있어 사용자 경험이 보다 원활해질 수 있습니다. 단, 필요한 경우에만 양보함으로써 처리할 사용자 입력이 없는 경우에도 현재 작업을 계속 수행할 수 있습니다. 이렇게 하면 작업이 현재 작업 이후에 예약된 다른 중요하지 않은 브라우저 시작 작업 뒤에 대기열 뒤에 배치되는 것도 방지됩니다.
+
+## Interfaces
+[`Scheduler`](https://developer.mozilla.org/en-US/docs/Web/API/Scheduler)<br />
+예약할 우선 순위 작업을 추가하는 [`postTask()`](https://developer.mozilla.org/en-US/docs/Web/API/Scheduler/postTask) 방법이 포함되어 있습니다. 이 인터페이스의 인스턴스는 [`Window`](https://developer.mozilla.org/en-US/docs/Web/API/Window)또는 [`WorkerGlobalScope`](https://developer.mozilla.org/en-US/docs/Web/API/WorkerGlobalScope) 글로벌 객체(`this.scheduler`)에서 사용할 수 있습니다.
