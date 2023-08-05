@@ -309,3 +309,5 @@ background 2
 > 참고: 신호를 사용하여 작업 우선 순위를 설정하고 변경하는 것은 `postTask()`에 대한 `options.priority` 인자가 설정되지 않은 경우와 `options.signal`가 `TaskSignal`인 경우 (`AbortSignal`가 아닌 경우)에만 작동합니다.
 
 아래 코드는 먼저 `TaskController`에서 신호의 초기 우선 순위를 `user-blocking`로 설정하여 `TaskController() constructor`를 생성하는 방법을 보여줍니다.
+
+그런 다음 코드는 컨트롤러의 신호에 이벤트 수신기를 추가하기 위해 `addEventListener()`를 사용합니다(이벤트 핸들러를 추가하기 위해 `TaskSignal.onprioritychange` 속성을 사용할 수 있음). 이벤트 핸들러는 이벤트에 대한 `previousPriority`를 사용하여 원래 우선 순위를 얻고 이벤트 대상에 대한 `TaskSignal.priority`를 사용하여 새로운/현재 우선 순위를 얻습니다.
