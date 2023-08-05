@@ -290,3 +290,5 @@ if ("scheduler" in this) {
   scheduler.postTask(() => mylog("user-visible 3 (default)"));
 }
 ```
+
+아래 출력은 태스크가 우선 순위와 선언 순서로 실행되는 것을 보여줍니다.
