@@ -109,3 +109,32 @@ function main() {
 그러나 이러한 구조는 메인 스레드 차단에 도움이 되지 않습니다. 5개의 작업을 모두 하나의 main function 내부에서 실행하기 때문에 브라우저는 이를 모두 하나의 작업으로 실행합니다.
 
 이를 처리하기 위해 주기적으로 함수를 실행하여 코드가 메인 스레드에 양보하도록 도움 줄 수 있습니다. 이는 코드가 여러 작업으로 분할되고 브라우저가 UI 업데이트와 같은 우선 순위가 높은 작업을 처리할 수 있는 기회가 제공됩니다. 이 함수의 일반적인 패턴은 `setTimeout()`을 사용하여 실행을 별도의 작업으로 연기합니다.
+
+```js
+function yield() {
+  return new Promise((resolve) => {
+    setTimeout(resolve, 0);
+  });
+}
+```
+
+이는 각 작업이 실행된 후 메인 스레드에 양보하기 위해 다음과 같은 task runner pattern 내부에서 사용할 수 있습니다:
+
+```js
+async function main() {
+  // Create an array of functions to run
+  const tasks = [a, b, c, d, e];
+
+  // Loop over the tasks
+  while (tasks.length > 0) {
+    // Shift the first task off the tasks array
+    const task = tasks.shift();
+
+    // Run the task
+    task();
+
+    // Yield to the main thread
+    await yield();
+  }
+}
+```
