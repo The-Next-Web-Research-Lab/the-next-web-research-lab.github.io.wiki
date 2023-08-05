@@ -292,3 +292,13 @@ if ("scheduler" in this) {
 ```
 
 아래 출력은 태스크가 우선 순위와 선언 순서로 실행되는 것을 보여줍니다.
+
+```
+user-blocking 1
+user-blocking 2
+user-visible 1
+user-visible 2
+user-visible 3 (default)
+background 1
+background 2
+```
