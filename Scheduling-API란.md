@@ -336,3 +336,10 @@ if ("scheduler" in this) {
 ```
 
 아래 출력은 우선 순위가 `user-blocking`에서 `background`로 성공적으로 변경되었음을 보여줍니다. 이 경우 우선 순위는 작업이 실행되기 전에 변경되지만 작업이 실행되는 동안에도 동일하게 변경될 수 있습니다.
+
+```
+Priority changed from user-blocking to background.
+Task 1
+```
+
+### 작업 취소
