@@ -386,3 +386,10 @@ if ("scheduler" in this) {
     .then((taskResult) => mylog(`${taskResult}`));
 }
 ```
+
+두 번째 문자열은 약 2초 후에 로그에 표시됩니다.
+
+```
+Next task should complete in about 2000ms
+Task delayed by 2000ms
+```
