@@ -315,4 +315,22 @@ background 2
 그런 다음 작업이 게시되어 신호를 전달한 다음 컨트롤러에서 `TaskController.setPriority()`를 호출하여 우선순위를 `background`로 즉시 변경합니다.
 
 ```js
+if ("scheduler" in this) {
+  // Create a TaskController, setting its signal priority to 'user-blocking'
+  const controller = new TaskController({ priority: "user-blocking" });
+  
+  // Listen for 'prioritychange' events on the controller's signal.
+  controller.signal.addEventListener("prioritychange", (event) => {
+    const previousPriority = event.previousPriority;
+    const newPriority = event.target.priority;
+    mylog(`Priority changed from ${previousPriority} to ${newPriority}.`);
+  });
+
+  // Post task using the controller's signal.
+  // The signal priority sets the initial priority of the task
+  scheduler.postTask(() => mylog("Task 1"), { signal: controller.signal });
+
+  // Change the priority to 'background' using the controller
+  controller.stPriority("background");
+}
 ```
