@@ -331,6 +331,6 @@ if ("scheduler" in this) {
   scheduler.postTask(() => mylog("Task 1"), { signal: controller.signal });
 
   // Change the priority to 'background' using the controller
-  controller.stPriority("background");
+  controller.setPriority("background");
 }
 ```
