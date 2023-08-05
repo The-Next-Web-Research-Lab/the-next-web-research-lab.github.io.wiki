@@ -166,3 +166,15 @@ async function main() {
 ## Interfaces
 [`Scheduler`](https://developer.mozilla.org/en-US/docs/Web/API/Scheduler)<br />
 예약할 우선 순위 작업을 추가하는 [`postTask()`](https://developer.mozilla.org/en-US/docs/Web/API/Scheduler/postTask) 방법이 포함되어 있습니다. 이 인터페이스의 인스턴스는 [`Window`](https://developer.mozilla.org/en-US/docs/Web/API/Window)또는 [`WorkerGlobalScope`](https://developer.mozilla.org/en-US/docs/Web/API/WorkerGlobalScope) 글로벌 객체(`this.scheduler`)에서 사용할 수 있습니다.
+
+`Scheduling`<br />
+이벤트 큐에 보유 중인 입력 이벤트가 있는지 확인하는 `isInputPending()` 메서드가 포함되어 있습니다.
+
+`TaskController`<br />
+작업을 중단하고 우선 순위를 변경할 수 있습니다.
+
+`TaskSignal`<br />
+작업을 중단하고 필요한 경우 `TaskController` 객체를 사용하여 우선 순위를 변경할 수 있는 신호 객체입니다.
+
+`TaskPriorityChangeEvent`<br />
+작업 우선 순위가 병결될 때 전송되는 `prioritychange` 이벤트의 인터페이스입니다.
