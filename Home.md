@@ -50,6 +50,10 @@
 
 ---
 
+## 아카이빙
+- [Scheduling API](Scheduling-API)
+- [Client Hints](Client-Hints)
+
 
 ## 참고 사이트
 ### 언어
