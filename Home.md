@@ -3,7 +3,6 @@
 - [리디자인](리디자인)
 
 ## 진행 중
-- 프로젝트 관리 [버전 사용 방법](버전-사용-방법)
 - 8/7-8 [Scheduling API](Scheduling-API)
 - 8/9-10 [Client Hints](Client-Hints)
 
