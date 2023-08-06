@@ -3,7 +3,8 @@
 - [리디자인](리디자인)
 
 ## 진행 중
-- 8/3~4 (진행 중) [Scheduling API](Scheduling-API)
+- 8/7-8 [Scheduling API](Scheduling-API)
+- 8/9-10 [Client Hints](Client-Hints)
 
 ## 독학캠프
 > https://github.com/The-Next-Web-Research-Lab/doghag-camp
@@ -13,7 +14,6 @@
 > - https://developer.chrome.com/tags/origin-trials/
 > - https://developer.mozilla.org/ko/docs/Web/API
 
-- 8/7~10 [Client Hints](Client-Hints)
 - 8/14~18 [WebGPU](WebGPU)
 - 8/21~25 [Compute Pressure API](Compute-Pressure-API)
 - 8/28~9/1 [Soft Navigations](Soft-Navigations)
