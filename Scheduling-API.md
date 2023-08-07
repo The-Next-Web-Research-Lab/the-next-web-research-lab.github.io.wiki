@@ -1,4 +1,4 @@
-- [Scheduling API](Scheduling-API)
+- [Scheduling API 정리](Scheduling-API-정리)
 
 ### 참고자료
 - [Scheduling API란](Scheduling-API란)
