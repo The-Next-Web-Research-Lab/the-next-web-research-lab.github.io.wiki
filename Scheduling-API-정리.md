@@ -59,16 +59,18 @@ if ("scheduler" in this) {
   - 렌더링에 필요하지 않는 로그 처리 또는 3rd-party 라이브러리 초기화가 포함됨
  
 ```js
+const log = txt => () => console.log(txt);
+
 if ("scheduler" in this) {
-  scheduler.postTask(() => mylog("background 1"), { priority: "background" });
-  scheduler.postTask(() => mylog("user-visible 1"), { priority: "user-visible" });
-  scheduler.postTask(() => mylog("user-blocking 1"), { priority: "user-blocking" });
+  scheduler.postTask(log("background 1"), { priority: "background" });
+  scheduler.postTask(log("user-visible 1"), { priority: "user-visible" });
+  scheduler.postTask(log("user-blocking 1"), { priority: "user-blocking" });
 
-  scheduler.postTask(() => mylog("background 2"), { priority: "background" });
-  scheduler.postTask(() => mylog("user-visible 2"), { priority: "user-visible" });
-  scheduler.postTask(() => mylog("user-blocking 2"), { priority: "user-blocking" });
+  scheduler.postTask(log("background 2"), { priority: "background" });
+  scheduler.postTask(log("user-visible 2"), { priority: "user-visible" });
+  scheduler.postTask(log("user-blocking 2"), { priority: "user-blocking" });
 
-  scheduler.postTask(() => mylog("user-visible 3 (default)"));
+  scheduler.postTask(log("user-visible 3 (default)"));
 }
 ```
 
