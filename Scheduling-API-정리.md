@@ -74,7 +74,37 @@ if ("scheduler" in this) {
 }
 ```
 
+아래 로그는 위 작업의 출력을 보여줍니다.
+
+```
+user-blocking 1
+user-blocking 2
+user-visible 1
+user-visible 2
+user-visible 3 (default)
+background 1
+background 2
+```
+
 ### 작업 지연
+두 번째 인자 옵션에서 `delay` 프로퍼티에 정수 밀리초를 지정하여 작업을 지연시킬 수 있습니다. 이렇게 하면 `setTimeout()`를 사용하여 생성될 수 있는 것처럼 시간 초과 시에 작업이 우선 순위 큐에 효과적으로 추가됩니다. `delay`은 작업이 스케줄러에 추가되기 전까지의 최소 시간임으로 시간이 더 길 수도 있습니다.
+
+```js
+if ("scheduler" in this) {
+  scheduler
+    .postTask(() => "Task delayed by 2000ms", { delay: 2000 })
+    .then((taskResult) => console.log(taskResult));
+  scheduler
+    .postTask(() => "Next task should complete in about 2000ms", { delay: 1 })
+    .then((taskResult) => console.log(taskResult));
+}
+```
+
+두 번째 문자열은 약 2초 후에 로그에 표시됩니다.
+```
+Next task should complete in about 2000ms
+Task delayed by 2000ms
+```
 
 ### 작업 중단
 
