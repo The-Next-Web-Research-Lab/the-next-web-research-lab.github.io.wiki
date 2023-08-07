@@ -107,5 +107,23 @@ Task delayed by 2000ms
 ```
 
 ### 작업 중단
+`TaskController` 또는 `AbortController`를 사용하여 정확히 같은 방식으로 작업을 중단할 수 있습니다. 차이점은 작업 우선 순위도 설정하려면 `TaskController`를 사용해야 합니다.
+
+아래 코드는 `TaskController`를 생성하고 `signal`에 전달합니다. `abortTaskController.abort()`를 실행하면 `Promise`가 거부되고 `catch` 블록에 걸려 기록됩니다.
+
+```js
+if ("scheduler" in this) {
+  const abortTaskController = new TaskController();
+
+  scheduler
+    .postTask(() => console.log("Task executing"), {
+       signal: abortTaskController.signal,
+    })
+    .then((taskResult) => console.log(taskResult))
+    .catch((error) => console.log(`Error: ${error}`);
+
+  abortTaskController.abort();
+}
+```
 
 ### 우선 순위 변경
