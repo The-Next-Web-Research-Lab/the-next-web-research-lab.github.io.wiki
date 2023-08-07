@@ -126,4 +126,9 @@ if ("scheduler" in this) {
 }
 ```
 
+아래 로그에는 작업 중단 로그가 표시됩니다. 
+```
+Error: AbortError: signal is aborted without reason
+```
+
 ### 우선 순위 변경
