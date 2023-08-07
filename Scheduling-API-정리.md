@@ -131,10 +131,10 @@ if ("scheduler" in this) {
 Error: AbortError: signal is aborted without reason
 ```
 
-### 우선 순위 변경
-두 번째 인자 옵션에서 `signal` 프로퍼티에 `TaskController`를 지정할 수 있으며 초기 우선 순위를 설정할 수 있습니다.
+### 우선순위 변경
+두 번째 인자 옵션에서 `signal` 프로퍼티에 `TaskController`를 지정할 수 있으며 초기 우선순위를 설정할 수 있습니다.
 
-그런 다음 `addEventListener()`을 사용해서 우선 순위 변경의 이벤트를 받을 수 있고, `setPriority()`을 호출하여 우선 순위를 변경할 수 있습니다.
+그런 다음 `addEventListener()`을 사용해서 우선순위 변경의 이벤트를 받을 수 있고, `setPriority()`을 호출하여 우선순위를 변경할 수 있습니다.
 
 ```js
 if ("scheduler" in this) {
@@ -151,7 +151,7 @@ if ("scheduler" in this) {
   controller.setPriority("background");
 }
 ```
-아래 출력은 우선 순위가 `user-blocking`에서 `background`로 변경되었음을 보여줍니다.
+아래 출력은 우선순위가 `user-blocking`에서 `background`로 변경되었음을 보여줍니다.
 
 ```
 Priority changed from user-blocking to background.
