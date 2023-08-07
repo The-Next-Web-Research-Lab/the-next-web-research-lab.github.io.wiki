@@ -132,3 +132,22 @@ Error: AbortError: signal is aborted without reason
 ```
 
 ### 우선 순위 변경
+두 번째 인자 옵션에서 `signal` 프로퍼티에 `TaskController`를 지정할 수 있으며 초기 우선 순위를 설정할 수 있습니다.
+
+그런 다음 `addEventListener()`을 사용해서 우선 순위 변경의 이벤트를 받을 수 있고, `setPriority()`을 호출하여 우선 순위를 변경할 수 있습니다.
+
+```js
+if ("scheduler" in this) {
+  const controller = new TaskController({ priority: "user-blocking" });
+  
+  controller.signal.addEventListener("prioritychange", (event) => {
+    const previousPriority = event.previousPriority;
+    const newPriority = event.target.priority;
+    console.log(`Priority changed from ${previousPriority} to ${newPriority}.`);
+  });
+
+  scheduler.postTask(() => console.log("Task"), { signal: controller.signal });
+
+  controller.setPriority("background");
+}
+```
