@@ -1,8 +1,8 @@
 ---
-title: Scheduling API
+title: 메인 스레드 최적화를 위한 Scheduling API
 ---
 
-# Scheduling API
+# 메인 스레드 최적화를 위한 Scheduling API
 ## 스케줄링이란?
 메인 스레드는 렌더링, 네트워트 응답, GC 등 다양한 역할을 수행합니다.
 메인 스레드에 많은 작업들이 예약되며 웹 사이트의 성능과 사용성 경험이 저하됩니다. 그래서 우선 순위가 다른 작업을 효율적으로 등록하고 제어하기 위해 스케줄링을 합니다.
@@ -29,3 +29,25 @@ Native Scheduling API를 통해 공유된 우선 순위 개념을 갖는 것은 
 Native Scheduling API에서는 `isInputPending()` 및 `isFramePending()`으로 양보할 시기를 체크 할 수  있습니다. 또한 `scheduler.yield()`로 양보하고 제어권을 찾을 수 있습니다.
 
 ## Scheduling API 기능
+웹 사이트 개발자 코드 또는 3rd-party 라이브러리 및 프레임워크 처럼 애플리케이션에 속한 모든 작업의 우선 순위를 지정하는 표준화된 방법을 제공합니다.
+
+API는 Promise 기반이며 작업 우선 순위를 설정 및 변경하고, 스케줄러에 추가되는 작업을 지연하고, 작업을 중단하고, 우선 순위 변경 및 중단 이벤트를 모니터링하는 기능을 지원합니다.
+
+### 기능 체크
+현재 스코프에 노출된 global `this`에서 `scheduler` 속성을 테스트하여 API가 이 브라우저에서 지원되는 경우 아래 코드는 "Feature: Supported"을 출력합니다.
+```js
+// Check that feature is supported
+if ("scheduler" in this) {
+  mylog("Feature: Supported");
+} else {
+  mylog("Feature: NOT Supported");
+}
+```
+
+### 우선 순위
+
+### 작업 지연
+
+### 작업 중단
+
+### 우선 순위 변경
