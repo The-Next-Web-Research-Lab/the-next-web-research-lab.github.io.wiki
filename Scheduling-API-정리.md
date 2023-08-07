@@ -151,3 +151,9 @@ if ("scheduler" in this) {
   controller.setPriority("background");
 }
 ```
+아래 출력은 우선 순위가 `user-blocking`에서 `background`로 변경되었음을 보여줍니다.
+
+```
+Priority changed from user-blocking to background.
+Task
+```
