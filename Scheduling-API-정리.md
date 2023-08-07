@@ -45,6 +45,32 @@ if ("scheduler" in this) {
 ```
 
 ### 우선 순위
+두 번째 인자 옵션에서 `priority` 프로퍼티를 사용하여 작업 우선 순위를 설정할 수 있습니다. 우선 순위는 `user-blocking`, `user-visible`, `background`로 자세한 실행시점은 다음과 같습니다:
+
+- `user-blocking`
+  - 사용자의 페이지와 상호 작용하는 것을 중지하는 작업
+  - 페이지를 사용할 수 있는 지점까지 렌더링하거나 사용자 입력에 응답하는 작업이 포함됨
+- `user-visible`
+  - 기본 우선 순위
+  - 사용자가 볼 수 있지만 사용자 작업을 반드시 차단할 필요는 없는 작업
+  - 페이지의 비필수적인 이미지 또는 애니메이션을 렌더링하는 작업이 포함됨
+- `background`
+  - 시간이 중요하지 않는 작업
+  - 렌더링에 필요하지 않는 로그 처리 또는 3rd-party 라이브러리 초기화가 포함됨
+ 
+```js
+if ("scheduler" in this) {
+  scheduler.postTask(() => mylog("background 1"), { priority: "background" });
+  scheduler.postTask(() => mylog("user-visible 1"), { priority: "user-visible" });
+  scheduler.postTask(() => mylog("user-blocking 1"), { priority: "user-blocking" });
+
+  scheduler.postTask(() => mylog("background 2"), { priority: "background" });
+  scheduler.postTask(() => mylog("user-visible 2"), { priority: "user-visible" });
+  scheduler.postTask(() => mylog("user-blocking 2"), { priority: "user-blocking" });
+
+  scheduler.postTask(() => mylog("user-visible 3 (default)"));
+}
+```
 
 ### 작업 지연
 
