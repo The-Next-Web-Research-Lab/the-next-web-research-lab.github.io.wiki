@@ -12,6 +12,20 @@ title: Scheduling API
 - 미지원 브라우저: Firefox / Safari
 - [Browser compatibility](https://developer.mozilla.org/en-US/docs/Web/API/Prioritized_Task_Scheduling_API#browser_compatibility)
 
-## 네이티브 스케줄링 API가 필요한 이유?
+## Native Scheduling API가 필요한 이유?
+### 1. 메인 스레드에서 협력하는 행위자들 간의 조정
+애플리케이션은 1st-party, 1st-party 라이브러리, 3rd-party 라이브러리 및 프레임워크 스크립트로 구성될 수 있습니다. 동시에 브라우저는 `fetch()` 및 GC, 렌더링 같은 메인 스레드에 실행할 작업들이 있습니다.
+
+Native Scheduling API를 통해 공유된 우선 순위 개념을 갖는 것은 브라우저가 더 효율적인 스케줄링 결정을 내리는데 도움이 되고 사용자 경험을 향상 시키는데 도움이 될 수 있습니다.
+
+### 2. 서로 다른 Scheduling API
+스크립트 청크를 스케줄링해야 함에도 불구하고 플랫폼에는 통합 API가 부족합니다. 개발자는 작업을 스케줄링할 때 `setTimeout`, `requestAnimationFrame`, `requestIdleCallback`, `postMessage`을 선택할 수 있습니다.
+
+이러한 다른 Scheduling API는 개발자가 스케줄링 코드를 작성하는 것을 더욱 어렵게하며 이를 위해서는 브라우저의 이벤트 루프에 대한 지식이 필요합니다.
+
+### 3. 브라우저에 양보할 시기 결정
+사용성을 위해서 브라우저에게 적절하게 메인 스레드를 양보해야 합니다. 하지만 양보에는 오버헤드가 있습니다. 작업 등록 및 컨텍스트 전환에 따른 오버헤드, 제어권 획득 비용이 등으로 인해 작업 지연 시간이 증가할 수 있습니다.
+
+Native Scheduling API에서는 `isInputPending()` 및 `isFramePending()`으로 양보할 시기를 체크 할 수  있습니다. 또한 `scheduler.yield()`로 양보하고 제어권을 찾을 수 있습니다.
 
 ## Scheduling API 기능
