@@ -120,7 +120,7 @@ if ("scheduler" in this) {
        signal: abortTaskController.signal,
     })
     .then((taskResult) => console.log(taskResult))
-    .catch((error) => console.log(`Error: ${error}`);
+    .catch((error) => console.log(`Error: ${error}`));
 
   abortTaskController.abort();
 }
