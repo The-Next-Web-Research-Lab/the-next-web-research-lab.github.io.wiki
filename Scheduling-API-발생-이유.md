@@ -31,7 +31,7 @@ https://github.com/WICG/scheduling-apis/tree/main
 
 ### 2. 서로 다른 스케줄링 API 집합
 스크립트 청크를 스케줄링해야 함에도 불구하고 플랫폼에는 이를 위한 통합 API가 부족합니다.
-개발자는 작업을 스케줄링할 때 setTimeout, postMessage, requestAnimationFrame 또는 requestIdelCallback을 선택할 수 있습니다.
+개발자는 작업을 스케줄링할 때 setTimeout, postMessage, requestAnimationFrame 또는 requestIdleCallback을 선택할 수 있습니다.
 
 이러한 상이한 스케줄링 API 집합은 개발자가 스케줄링 코드를 작성하는 것을 더욱 어렵게 하며, 이를 위해서는 브라우저의 이벤트 루프에 대한 전문 지식이 필요합니다. 통합된 네이티브 스케줄링 API([`schedular.postTask()`](https://github.com/WICG/scheduling-apis/blob/main/explainers/prioritized-post-task.md))를 생성하면 이를 완화할 수 있습니다.
 
