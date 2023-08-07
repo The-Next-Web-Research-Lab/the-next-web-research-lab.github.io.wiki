@@ -3,8 +3,7 @@
 - [리디자인](리디자인)
 
 ## 진행 중
-- 8/7-8 [Scheduling API](Scheduling-API)
-- 8/9-10 [Client Hints](Client-Hints)
+- 8/8-10 [Client Hints](Client-Hints)
 
 ## 독학캠프
 > https://github.com/The-Next-Web-Research-Lab/doghag-camp
