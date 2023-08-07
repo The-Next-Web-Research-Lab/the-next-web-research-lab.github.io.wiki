@@ -1,6 +1,6 @@
 # Scheduling API 발생 이유
 ## 출처
-https://github.com/WICG/scheduling-apis/blob/main/explainers/prioritized-post-task.md
+https://github.com/WICG/scheduling-apis/tree/main
 
 ## 모티브: 메인 스레드 경합
 애플리케이션은 페이지 로드 중이나 사용자 조작 등 다양한 포인트에서 메인 스레드 경합이 발생할 수 있습니다.
