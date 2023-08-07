@@ -38,9 +38,9 @@ API는 Promise 기반이며 작업 우선 순위를 설정 및 변경하고, 스
 ```js
 // Check that feature is supported
 if ("scheduler" in this) {
-  mylog("Feature: Supported");
+  console.log("Feature: Supported");
 } else {
-  mylog("Feature: NOT Supported");
+  console.log("Feature: NOT Supported");
 }
 ```
 
