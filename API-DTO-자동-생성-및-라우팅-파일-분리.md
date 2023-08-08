@@ -36,5 +36,6 @@ DTO 코드가 많으면 git 저장소에 push 할 때 diff가 많이 생기고, 
 - export declare type ⇒ export type
 ```
 
-- swagger-typescript-api를 사용할 때는 옵션 적절하게 잘 사용해야함
-- 코드 크롤링 및 생성 후 코드 정리는 prettier 사용하는게 심플함
+## 마치며
+오픈 소스를 활용해서 생성된 TypeScript 코드는 현재 프로젝트의 코딩룰과 다르게 설정되어 있을 수 있다.
+Swagger의 DTO 파일을 자동 생성할 때 eslint, prettier 명령어를 사용하면 쉽게 해결할 수 있다.
