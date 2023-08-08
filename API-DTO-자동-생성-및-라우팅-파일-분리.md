@@ -29,8 +29,7 @@ swagger-typescript-api -p {Swagger JSON 주소} -o ./src/api/apiRouteTypes --no-
 ## 라우트 파일 분리
 현업에서는 기능 별로 담당자가 다를 때가 있는데, 이때 기능별로 REST API가 다를때가 있습니다. 공통 DTO 파일은 동료들과 같은 저장소를 사용할 때 저장소 파일에서 충돌 문제가 발생되곤합니다. 때문에 코드 머지를 하거나 Pull Request에서 충돌 문제를 수동으로 해결하는 경우가 발생합니다.
 
-이 문제를 해결하기 위해 [`dts-bundle-generator`](https://www.npmjs.com/package/dts-bundle-generator)를 사용해서 라우트 DTO 각각 번들링합니다. 하지만 번들링 파일은 Declaration File 문법을 사용하고 라우트 DTO는 TypeScript 문법을 사용합니다. 
-때문에 번들링을 하기 위해서는 nodejs 스크립트로 번들링 코드의 조정이 필요합니다.
+이 문제를 해결하기 위해 [`dts-bundle-generator`](https://www.npmjs.com/package/dts-bundle-generator)를 사용해서 라우트 DTO 각각 번들링합니다. 하지만 번들링 파일은 Declaration File 문법을 사용하고 라우트 DTO는 TypeScript 문법을 사용하기 때문에 번들링을 하기 위해서는 nodejs 스크립트로 번들링 코드의 조정이 필요합니다.
 
 ```
 - export declare namespace 제거: TS에서 미사용
