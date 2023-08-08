@@ -15,7 +15,7 @@ Swagger 문서의 DTO는
 옵션을 적절하게 사용하면 파일을 분리해서 쉽게 관리할 수 있습니다. 프로젝트에서 사용할 때 `package.json`에 정의해서 사용했는데, 명령어와 옵션을 다음과 같습니다.
 
 ```
-swagger-typescript-api -p {Swagger JSON 주소} -o ./src/api/apiRouteTypes --no-client --route-types --modular --sort-types
+swagger-typescript-api -p {Swagger JSON 주소} -o {DTO 파일 경로} --no-client --route-types --modular --sort-types
 ```
 
 - `-p`는 swagger의 json 파일 주소를 설정합니다.
