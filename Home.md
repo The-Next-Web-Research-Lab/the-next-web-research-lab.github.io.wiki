@@ -4,7 +4,6 @@
 
 ## 진행 중
 
-- 8/8  [API DTO 자동 생성 및 라우팅 파일 분리](API-DTO-자동-생성-및-라우팅-파일-분리)
 - 8/8-10 [Client Hints](Client-Hints)
 
 ## 독학캠프
