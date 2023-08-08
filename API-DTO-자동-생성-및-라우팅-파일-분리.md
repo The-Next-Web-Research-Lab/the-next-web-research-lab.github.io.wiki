@@ -27,6 +27,12 @@ swagger-typescript-api -p {Swagger JSON 주소} -o ./src/api/apiRouteTypes --no-
 - `--modular`는 DTO 중에서 API 라우트에서 공통으로 사용하는 파일을 `data-contracts.ts` 파일로 분리할 지 설정합니다.
 - `--sort-types`는 DTO를 정렬해서 정의합니다.
 
+### 환경 설정 및 샘플 코드
+```
+$ npm init
+$ npm install -D swagger-typescript-api
+```
+
 ## 라우트 파일 분리
 현업에서는 기능 별로 담당자가 다를 때가 있는데, 이때 기능별로 REST API가 다를때가 있습니다. 공통 DTO 파일은 동료들과 같은 저장소를 사용할 때 저장소 파일에서 충돌 문제가 발생되곤합니다. 때문에 코드 머지를 하거나 Pull Request에서 충돌 문제를 수동으로 해결하는 경우가 발생합니다.
 
