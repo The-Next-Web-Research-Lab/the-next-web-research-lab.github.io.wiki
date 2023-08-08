@@ -3,3 +3,7 @@
 - swagger-typescript-api와 dts-bundle-generator 사용 후 TS와 Declaration File 문법 보정
   - export declare namespace 제거: TS에서 미사용
   - export declare type ⇒ export type
+
+- swagger-typescript-api를 사용할 때는 옵션 적절하게 잘 사용해야함
+- swagger-typescript-api -p [https://api-dev.ciety.dev/api-json](https://api-dev.ciety.dev/api-json) -o ./src/api/apiRouteTypes --no-client --route-types --modular --sort-types
+- 코드 크롤링 및 생성 후 코드 정리는 prettier 사용하는게 심플함
