@@ -22,14 +22,14 @@ swagger-typescript-api -p {Swagger JSON 주소} -o ./src/api/apiRouteTypes --no-
 - `-o`는 프로젝트 내에서 swagger DTO 파일을 저장할 위치를 설정합니다.
 - `--no-client`는 오픈 소스를 실행하면 API를 요청하는 JS 코드가 생성되는 데 이를 방지합니다.
 - `--route-types`는 API 라우트 경로를 각각 namespace를 분리해서 정의합니다.
-- `--modular`는 DTO 중에서 API 라우트에서 공통으로 사용하는 파일을 `data-contracts.ts` 파일로 분리할 지 설정합니다.
+- `--modular`는 DTO 중에서 API 라우트에서 공통으로 사용하는 파일을 `data-contracts.ts` 파일로 분리할지 설정합니다.
 - `--sort-types`는 DTO를 정렬해서 정의합니다.
 
 
 ## 라우트 파일 분리
-현업에서는 기능 별로 담당자가 다를 때가 있는데, 이때 기능별로 REST API가 다를때가 있습니다. 공통 DTO 파일은 동료들과 같은 저장소를 사용할 때 저장소 파일에서 충돌 문제가 발생되곤합니다. 때문에 코드 머지를 하거나 Pull Request에서 충돌 문제를 수동으로 해결하는 경우가 발생합니다.
+현업에서는 서비스 기능마다 REST API가 다르기도 하는데, 각 기능마다 프런트엔드 담당자가 다르기도 합니다. 동료들과 같은 저장소를 사용하는 상황에서 공통 DTO 파일은 저장소 파일에서 충돌 문제가 발생되곤 합니다. 때문에 코드 머지를 하거나 Pull Request에서 충돌 문제를 수동으로 해결하는 경우가 발생합니다.
 
-이 문제를 해결하기 위해 [`dts-bundle-generator`](https://www.npmjs.com/package/dts-bundle-generator)를 사용해서 라우트 DTO 각각 번들링합니다.
+이 문제를 해결하기 위해 [`dts-bundle-generator`](https://www.npmjs.com/package/dts-bundle-generator)를 사용해서 DTO 파일을 번들링합니다. 번들링은 아래와 같이 동작합니다. 
 
 ```js
 // route.ts
