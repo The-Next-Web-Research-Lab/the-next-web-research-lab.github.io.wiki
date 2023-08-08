@@ -1,9 +1,12 @@
-# Swagger 문서에 정의된 DTO 자동 생성 및 라우팅 파일 분리
+# Swagger 문서에 정의된 DTO 코드 자동 생성하기
 ## 서론
-타입스크립트를 사용하는 프런트엔드 개발자라면 REST API를 사용하기 전에 Swagger 문서를 보고 DTO를 정의하곤합니다.
-수동으로 정의도 가능하지만 오픈 소스를 활용하면 자동화도 가능합니다.
+이 글은 TypeScript와 Swagger를 사용하는 프로젝트 사례를 소개합니다.
 
-이 글에서는 Swagger 문서에 정의된 DTO를 자동으로 생성하는 방법과 더 나아가서 REST API가 많은 프로젝트에서 개발 생산성을 위해 라우팅 파일을 분리하는 방법을 소개합니다.
+프런트엔드 개발자라면 REST API를 사용하기 전에 Swagger 문서를 보고 DTO를 정의하곤합니다.
+수동으로 정의도 가능하지만 오픈 소스를 활용하면 자동화도 가능합니다.
+자동화하면 코딩룰을 별도로 정의할 필요 없고, REST API의 DTO가 변경되었을 때 쉽게 반영할 수 있습니다.
+
+이 글을 통해서 Swagger 문서에 정의된 DTO를 자동으로 생성하는 방법과 더 나아가서 규모가 큰 프로젝트에서 개발 생성성을 위해 라우팅 파일을 번들링하는 방법을 소개합니다.
 
 ## Swagger 문서에 정의된 DTO 자동 생성
 [`swagger-typescript-api`](https://www.npmjs.com/package/swagger-typescript-api) 를 사용하면 Swagger 문서의 DTO를 가져 올 수 있습니다.
