@@ -9,8 +9,6 @@ REST API를 사용하기 전에 Swagger 문서를 보고 DTO 파일을 정의하
 이 글을 통해서 Swagger 문서에 정의된 DTO를 자동으로 생성하는 방법과 큰 규모 프로젝트에서 개발 생성성을 위해 라우팅 파일을 번들링하는 방법을 소개합니다.
 
 ## Swagger 문서에 정의된 DTO 자동 생성
-우선 사례를 소개하고 실제로 동작하는 코드를 소개하겠습니다.
-
 Swagger 문서의 DTO는
 [`swagger-typescript-api`](https://www.npmjs.com/package/swagger-typescript-api) 를 사용하면 자동으로 프로젝트의 TypeScript 파일로 생성할 수 있습니다. 도입 초기에는 DTO를 단일 파일로 관리해서 Git diff가 많아지고 추가/수정된 DTO를 파악하기 힘들었습니다.
 
@@ -27,11 +25,6 @@ swagger-typescript-api -p {Swagger JSON 주소} -o ./src/api/apiRouteTypes --no-
 - `--modular`는 DTO 중에서 API 라우트에서 공통으로 사용하는 파일을 `data-contracts.ts` 파일로 분리할 지 설정합니다.
 - `--sort-types`는 DTO를 정렬해서 정의합니다.
 
-### 환경 설정 및 샘플 코드
-```
-$ npm init
-$ npm install -D swagger-typescript-api
-```
 
 ## 라우트 파일 분리
 현업에서는 기능 별로 담당자가 다를 때가 있는데, 이때 기능별로 REST API가 다를때가 있습니다. 공통 DTO 파일은 동료들과 같은 저장소를 사용할 때 저장소 파일에서 충돌 문제가 발생되곤합니다. 때문에 코드 머지를 하거나 Pull Request에서 충돌 문제를 수동으로 해결하는 경우가 발생합니다.
