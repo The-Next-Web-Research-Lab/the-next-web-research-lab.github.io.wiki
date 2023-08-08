@@ -15,7 +15,7 @@
 프로젝트에서 사용할 때 `package.json`에 정의해서 사용했는데, 명령어와 옵션을 다음과 같습니다.
 
 ```
-swagger-typescript-api -p https://{Swagger 주소}/api-json -o ./src/api/apiRouteTypes --no-client --route-types --modular --sort-types
+swagger-typescript-api -p {Swagger JSON 주소} -o ./src/api/apiRouteTypes --no-client --route-types --modular --sort-types
 ```
 
 - `-p`는 swagger의 json 파일 주소를 설정합니다.
