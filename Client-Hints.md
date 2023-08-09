@@ -34,9 +34,10 @@ const isOpera = userAgent.includes("OPR");
 const isChrome = userAgent.includes("Chrome") && !isEdge && !isOpera;
 ```
 
-Chromium 기반의 브라우저를 명확히 구분하기 위해서는 [Client Hints](https://developer.mozilla.org/en-US/docs/Web/API/User-Agent_Client_Hints_API) 스펙을 활용해야 합니다. Client Hints는 User-Agent의 오용을 방지하기 위해 만들어졌는데, 브라우저를 명확하게 구분 가능합니다.
+Chromium 기반의 브라우저를 명확히 구분하기 위해서는 [Client Hints](https://developer.mozilla.org/en-US/docs/Web/API/User-Agent_Client_Hints_API)을 활용해야 합니다. Client Hints는 User-Agent의 오용을 방지하기 위해 만들어졌고, 브라우저에서 문자열을 전달합니다.
 
-Chromium 기반 브라우저에서 `window.navigator.userAgentData.brands`를 통해 Client Hints를 조회하면 브라우저의 문자열이 포함된 것을 확인할 수 있습니다.
+Client Hints는 `window.navigator.userAgentData.brands`를 사용해서 조회할 수 있습니다.
+Chromium 기반 브라우저에서 Client Hints를 조회하면 브라우저별로 다른 문자열이 포함된 것을 확인할 수 있습니다.
 
 ```
 // Chrome
