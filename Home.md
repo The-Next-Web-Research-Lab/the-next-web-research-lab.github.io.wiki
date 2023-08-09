@@ -4,7 +4,6 @@
 
 ## 진행 중
 
-- 8/8-10 [Client Hints](Client-Hints)
 
 ## 독학캠프
 > https://github.com/The-Next-Web-Research-Lab/doghag-camp
