@@ -1,4 +1,5 @@
 # Client Hints 사용해서 Chromium 기반 브라우저 구분하기
+## User-Agent의 문제점
 [User-Agent](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/User-Agent)는 
 브라우저를 구분할 때 사용하곤 합니다. 하지만 아래와 같이 Chromium 기반 브라우저에서 `window.navigator.userAgent`로 User-Agent를 조회하면 동일한 문자열을 볼 수 있습니다.
 ```
@@ -34,6 +35,7 @@ const isOpera = userAgent.includes("OPR");
 const isChrome = userAgent.includes("Chrome") && !isEdge && !isOpera;
 ```
 
+## Client Hints 사용하기
 Chromium 기반의 브라우저를 명확히 구분하기 위해서는 [Client Hints](https://developer.mozilla.org/en-US/docs/Web/API/User-Agent_Client_Hints_API)을 활용해야 합니다. Client Hints는 User-Agent의 오용을 방지하기 위해 만들어졌고, 브라우저에서 문자열을 전달합니다.
 
 Client Hints는 `window.navigator.userAgentData.brands`를 사용해서 조회할 수 있습니다.
