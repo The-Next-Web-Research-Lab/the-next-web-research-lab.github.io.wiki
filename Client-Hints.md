@@ -1,5 +1,5 @@
 # Client Hints 사용해서 Chromium 기반 브라우저 구분하기
-User-Agent로 브라우저를 구분할 때 문자열을 구문 분석하여 불필요한 복잡성이 생기곤 합니다.
+[User-Agent](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/User-Agent)로 브라우저를 구분할 때 문자열을 구문 분석하여 불필요한 복잡성이 생기곤 합니다.
 아래와 같이 Chromium 기반 브라우저의 User-Agent를 보면 동일한 문자열을 볼 수 있습니다.
 ```
 // Chrome
