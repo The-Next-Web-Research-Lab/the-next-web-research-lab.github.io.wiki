@@ -15,4 +15,4 @@ Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)
 User-Agent에서 Chrome 브라우저를 구분하려면 어떻게 해야 할까요? OPR, Edg가 포함되지 않으면 Chrome으로 구분 가능할 것입니다.
 하지만 Chromium 기반의 다른 브라우저에서 접근하면 이 방식은 버그를 유발할 수 밖에 없습니다.
 
-Chromium 기반의 브라우저를 명확히 구분하기 위해서는 Client Hints 스펙을 활용해야 합니다.
+Chromium 기반의 브라우저를 명확히 구분하기 위해서는 [Client Hints](https://developer.mozilla.org/en-US/docs/Web/API/User-Agent_Client_Hints_API) 스펙을 활용해야 합니다.
