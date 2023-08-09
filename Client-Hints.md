@@ -26,6 +26,12 @@ Edg/91.0.864.59
 User-Agent에서 Chrome 브라우저를 구분하려면 어떻게 해야 할까요?
 OPR, Edg가 포함되지 않으면 Chrome으로 구분 가능할 것 같지만 Chromium 기반의 다른 브라우저에서 접근하면 이 방식은 버그를 유발할 수 있습니다.
 
+```js
+const isEdge = navigator.userAgent.includes("Edg");
+const isOpera = navigator.userAgent.includes("OPR");
+const isChrome = navigator.userAgent.includes("Chrome") && !isEdge && !isOpera;
+```
+
 Chromium 기반의 브라우저를 명확히 구분하기 위해서는 [Client Hints](https://developer.mozilla.org/en-US/docs/Web/API/User-Agent_Client_Hints_API) 스펙을 활용해야 합니다. Client Hints는 User-Agent의 오용을 방지하기 위해 만들어졌는데, 브라우저를 명확하게 구분 가능합니다.
 
 Chromium 기반 브라우저에서 `window.navigator.userAgentData.brands`를 통해 Client Hints를 조회하면 브라우저의 문자열이 포함된 것을 확인할 수 있습니다.
