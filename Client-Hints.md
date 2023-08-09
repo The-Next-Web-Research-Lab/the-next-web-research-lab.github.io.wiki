@@ -30,7 +30,7 @@ OPR, Edg가 포함되지 않으면 Chrome으로 구분 가능할 것 같지만 C
 const userAgent = window.navigator.userAgent;
 const isEdge = userAgent.includes("Edg");
 const isOpera = userAgent.includes("OPR");
-// Edge, Opara 이외 Chromium 기반 브라우저에서 항상 true
+// Chrome이 아닌 Edge, Opara 이외 Chromium 기반 브라우저에서 항상 true
 const isChrome = userAgent.includes("Chrome") && !isEdge && !isOpera;
 ```
 
