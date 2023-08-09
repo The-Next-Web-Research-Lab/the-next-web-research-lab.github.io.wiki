@@ -97,4 +97,3 @@ const isEdge = userAgentBrands.includes("Microsoft Edge");
 const isOpera = userAgentBrands.includes("Opera");
 const isChrome = userAgentBrands.includes("Google Chrome");
 ```
-```
