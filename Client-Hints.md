@@ -1,4 +1,4 @@
-# Client Hints 사용해서 Chromium 기반 브라우저 구분하기
+# Client Hints로 클린 하게 브라우저 분기하기
 ## User-Agent의 문제점
 [User-Agent](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/User-Agent)는 
 브라우저를 구분할 때 사용하곤 합니다. 하지만 아래와 같이 Chromium 기반 브라우저에서 `window.navigator.userAgent`로 User-Agent를 조회하면 동일한 문자열을 볼 수 있습니다.
