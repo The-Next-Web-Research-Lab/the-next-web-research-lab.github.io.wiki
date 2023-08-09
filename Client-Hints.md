@@ -1,5 +1,6 @@
-chromium 기반 브라우저 구분할때 유용함.
-
+# Client Hints 사용해서 Chromium 기반 브라우저 구분하기
+User-Agent로 브라우저를 구분할 때 문자열을 구문 분석하여 불필요한 복잡성이 생기곤 합니다.
+아래와 같이 Chromium 기반 브라우저의 User-Agent를 보면 동일한 문자열을 볼 수 있습니다.
 ```
 // Chrome
 Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/51.0.2704.103 Safari/537.36
@@ -10,3 +11,8 @@ Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/51
 // Edge
 Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36 Edg/91.0.864.59
 ```
+
+User-Agent에서 Chrome 브라우저를 구분하려면 어떻게 해야 할까요? OPR, Edg가 포함되지 않으면 Chrome으로 구분 가능할 것입니다.
+하지만 Chromium 기반의 다른 브라우저에서 접근하면 이 방식은 버그를 유발할 수 밖에 없습니다.
+
+Chromium 기반의 브라우저를 명확히 구분하기 위해서는 Client Hints 스펙을 활용해야 합니다.
