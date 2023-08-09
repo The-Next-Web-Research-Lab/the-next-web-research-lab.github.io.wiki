@@ -89,7 +89,7 @@ Chromium 기반 브라우저에서 Client Hints를 조회하면 브라우저별�
 ]
 ```
 
-위 처럼 브라우저의 문자열을 명확히 구분할 수 있습니다. 때문에 User-Agent와 다르게 아래와 같이 버그 없는 코드를 작성할 수 있습니다.
+위처럼 브라우저의 문자열을 명확히 구분할 수 있습니다. 때문에 User-Agent와 다르게 아래와 같이 버그 없는 코드를 작성할 수 있습니다.
 ```js
 const userAgentBrands = window.navigator
   .userAgentData.brands.map(({brand}) => brand);
