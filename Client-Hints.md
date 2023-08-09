@@ -54,6 +54,22 @@ Chromium 기반 브라우저에서 `window.navigator.userAgentData.brands`를 �
     }
 ]
 
+// Opera
+[
+    {
+        "brand": "Not/A)Brand",
+        "version": "99"
+    },
+    {
+        "brand": "Opera",
+        "version": "101"
+    },
+    {
+        "brand": "Chromium",
+        "version": "115"
+    }
+]
+
 // Edge
 [
     {
