@@ -3,7 +3,8 @@
 - [리디자인](리디자인)
 
 ## 진행 중
-
+- 8/10 [버저닝 API DTO의 버전 변경 자동화](버저닝-API-DTO의-버전-변경-자동화)
+- 8/14~18 [WebGPU](WebGPU)
 
 ## 독학캠프
 > https://github.com/The-Next-Web-Research-Lab/doghag-camp
@@ -13,7 +14,6 @@
 > - https://developer.chrome.com/tags/origin-trials/
 > - https://developer.mozilla.org/ko/docs/Web/API
 
-- 8/14~18 [WebGPU](WebGPU)
 - 8/21~25 [Compute Pressure API](Compute-Pressure-API)
 - 8/28~9/1 [Soft Navigations](Soft-Navigations)
 
@@ -31,7 +31,6 @@
 > 10년간 20개 이상의 서비스를 개발하며 생긴 경험과 생각을 담았습니다.
 > - [프로젝트 리스트](https://github.com/ChoDragon9/resume/blob/master/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EB%A6%AC%EC%8A%A4%ED%8A%B8.md)
 
-- 8/10 [버저닝 API DTO의 버전 변경 자동화](버저닝-API-DTO의-버전-변경-자동화)
 - 8/15 [이미지 에셋 컴포넌트 생성 모듈](이미지-에셋-컴포넌트-생성-모듈)
 - 8/17 [생산성 향상을 위한 nodejs 기능 정리
 ](생산성-향상을-위한-nodejs-기능-정리)
