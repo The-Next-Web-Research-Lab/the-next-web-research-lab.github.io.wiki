@@ -3,6 +3,7 @@
 - [리디자인](리디자인)
 
 ## 진행 중
+- [일정산정](일정산정)
 - 8/10 [버저닝 API DTO의 버전 변경 자동화](버저닝-API-DTO의-버전-변경-자동화)
 - 8/14~18 [Picture In Picture](Picture-In-Picture)
 
