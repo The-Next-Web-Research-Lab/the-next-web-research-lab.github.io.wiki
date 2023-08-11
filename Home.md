@@ -4,7 +4,7 @@
 
 ## 진행 중
 - 8/10 [버저닝 API DTO의 버전 변경 자동화](버저닝-API-DTO의-버전-변경-자동화)
-- 8/14~18 [WebGPU](WebGPU)
+- 8/14~18 [Picture In Picture](Picture-In-Picture)
 
 ## 독학캠프
 > https://github.com/The-Next-Web-Research-Lab/doghag-camp
@@ -14,8 +14,9 @@
 > - https://developer.chrome.com/tags/origin-trials/
 > - https://developer.mozilla.org/ko/docs/Web/API
 
-- 8/21~25 [Compute Pressure API](Compute-Pressure-API)
+- 8/21~25 [WebGPU](WebGPU)
 - 8/28~9/1 [Soft Navigations](Soft-Navigations)
+- 9/4-8 [Compute Pressure API](Compute-Pressure-API)
 
 ## 실용주의 프런트엔드
 > 시니어 프런트엔드 개발자가 되는 과정에서 중요한 노하우를 담았습니다.
