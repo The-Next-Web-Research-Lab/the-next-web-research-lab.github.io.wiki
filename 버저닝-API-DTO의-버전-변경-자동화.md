@@ -1,3 +1,0 @@
-- 의존성 방향: [API 유틸 함수] ⇒ [API 버전 TS 파일] ⇒ [API DTO]
-- swagger-typescript-api로 [API DTO] 업데이트
-- [API 버전 TS 파일]은 nodejs로 버전 변경
