@@ -2,6 +2,8 @@
 #### Q. JavaScript의 이벤트 루프에 대해서 설명해주세요.
 > 출처: https://developer.mozilla.org/ko/docs/Web/JavaScript/Event_loop
 
+JavaScript의 런타임 모델로 코드의 실행, 이벤트의 수집과 처리, 큐에 대기 중인 하위 작업을 처리하는 역할을 담당하고 있다.
+
 #### Q. 마이크로 태스크와 태스크에 대해서 설명해주세요.
 > https://developer.mozilla.org/ko/docs/Web/API/HTML_DOM_API/Microtask_guide#%ED%83%9C%EC%8A%A4%ED%81%AC_vs_%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%ED%83%9C%EC%8A%A4%ED%81%AC
 
