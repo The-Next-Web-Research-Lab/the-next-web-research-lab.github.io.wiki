@@ -32,6 +32,7 @@
   - https://github.com/ChoDragon9/posts/wiki/%EC%B0%B8%EA%B3%A0%EC%82%AC%EC%9D%B4%ED%8A%B8#%EA%B7%B8%EB%A6%BC-%EA%B7%B8%EB%A6%AC%EA%B8%B0-%ED%88%B4
   - https://github.com/ChoDragon9/posts/wiki/%EC%B0%B8%EA%B3%A0%EC%82%AC%EC%9D%B4%ED%8A%B8#%EC%9C%A0%EC%9A%A9%ED%95%9C-%EC%84%9C%EB%B9%84%EC%8A%A4
   - https://github.com/ChoDragon9/posts/wiki/%EC%B0%B8%EA%B3%A0%EC%82%AC%EC%9D%B4%ED%8A%B8#%EC%8B%9C%EA%B0%81%ED%99%94visualization
+- [이벤트 루프 테스크 큐](이벤트-루프-테스크-큐)
 
 ## 경험 정리
 > 10년간 20개 이상의 서비스를 개발하며 생긴 경험과 생각을 담았습니다.
