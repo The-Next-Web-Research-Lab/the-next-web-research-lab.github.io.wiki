@@ -11,7 +11,8 @@
 - "Picture"는 누군가가 그린 것이나 상상한 것을 나타낼 수 있습니다. 예를 들어, "I drew a picture of my dog." 또는 "I have a picture of him in my mind."과 같이 사용할 수 있습니다. "Photo"는 카메라로 찍은 것을 나타낼 수 있습니다. 예를 들어, "I took a photo of my dog." 또는 "I have a photo of him on my phone."과 같이 사용할 수 있습니다. 
 - "Picture"는 영화나 텔레비전 프로그램을 나타낼 수 있습니다. 예를 들어, "I watched a good picture last night." 또는 "This is a picture-in-picture feature."과 같이 사용할 수 있습니다. "Photo"는 이러한 의미로 사용할 수 없습니다.  
 
-: https://www.bing.com/search?q=picture+definition
-: https://www.bing.com/search?q=picture+vs+photo
-: https://www.bing.com/search?q=picture+movie
-: https://ko.m.wikipedia.org/wiki/%ED%94%BD%EC%B2%98_%EC%9D%B8_%ED%94%BD%EC%B2%98
+#### 출처
+- https://www.bing.com/search?q=picture+definition
+- https://www.bing.com/search?q=picture+vs+photo
+- https://www.bing.com/search?q=picture+movie
+- https://ko.m.wikipedia.org/wiki/%ED%94%BD%EC%B2%98_%EC%9D%B8_%ED%94%BD%EC%B2%98
