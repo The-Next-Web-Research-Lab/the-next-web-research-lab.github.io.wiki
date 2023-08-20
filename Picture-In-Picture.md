@@ -2,8 +2,6 @@
 
 > https://developer.mozilla.org/en-US/docs/Web/API/Picture-in-Picture_API
 
-> https://ko.m.wikipedia.org/wiki/%ED%94%BD%EC%B2%98_%EC%9D%B8_%ED%94%BD%EC%B2%98
-
 ## picture와 photo의 차이점은 무엇인가요?
 "Picture"와 "photo"는 비슷한 의미를 가지고 있지만, 약간의 차이점이 있습니다. 다음은 그 차이점을 설명하는 몇 가지 사실입니다.
 
