@@ -80,27 +80,23 @@ observer.observe({ type: 'soft-navigation' });
 ### LCP
 ```js
 const softNavigations = [];
-const observer = new PerformanceObserver(list => {
-  softNavigations.push(...list.getEntries());
+const softNavigationObserver = new PerformanceObserver(list => {
+    softNavigations.push(...list.getEntries());
+    console.log(...list.getEntries());
+});
+softNavigationObserver.observe({
+    type: 'soft-navigation'
 });
 
-observer.observe({
-  type: 'soft-navigation'
+const lcpObserver = new PerformanceObserver(list => {
+    for (const entry of list.getEntries()) {
+        const id = entry.navigationId;
+        const nav = softNavigations.filter(entry => entry.navigationId === id)[0];
+        console.log(entry);
+    }
 });
-
-const lcpEntries = [];
-const observer = new PerformanceObserver(list => {
-  lcpEntries.push(...list.getEntries());
+lcpObserver.observe({
+    type: 'largest-contentful-paint',
+    includeSoftNavigationObservations: true
 });
-
-observer.observe({
-  type: 'largest-contentful-paint',
-  includeSoftNavigationObservations: true
-});
-
-for (const entry of lcpEntries) {
-  const id = entry.navigationId;
-  const nav = softNavigations.filter(entry => entry.navigationId === id)[0];
-  entry.lcp_duration = entry.startTime - nav.startTime;
-}
 ```
