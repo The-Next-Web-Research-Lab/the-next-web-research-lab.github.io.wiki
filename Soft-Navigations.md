@@ -52,11 +52,32 @@ SoftNavigationEntry : PerformanceEntry {
 ## Examples
 > 아직 공식 배포 전으로 [chrome://flags/#enable-experimental-web-platform-features](chrome://flags/#enable-experimental-web-platform-features) 활성화 후 사용할 수 있음
 
+### 지원 확인
 ```js
-// 지원 확인
 const isSupportedSoftNavigation = PerformanceObserver.supportedEntryTypes.includes('soft-navigation');
 ```
 
+### Soft Navigation 확인
+```js
+const softNavigations = [];
+const observer = new PerformanceObserver(list => {
+  softNavigations.push(...list.getEntries());
+
+  console.log(...list.getEntries());
+});
+observer.observe({ type: 'soft-navigation' });
+```
+```
+{
+    "name": "https://github.com/WICG/soft-navigations/blob/main/README.md",
+    "entryType": "soft-navigation",
+    "startTime": 343297.30000019073,
+    "duration": 0,
+    "navigationId": "0e8e49eb-9642-40e3-b212-36b8ae7b30c1"
+}
+```
+
+### LCP
 ```js
 const softNavigations = [];
 const observer = new PerformanceObserver(list => {
