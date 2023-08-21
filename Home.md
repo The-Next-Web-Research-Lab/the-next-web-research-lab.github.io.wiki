@@ -9,8 +9,9 @@
 > - https://developer.mozilla.org/ko/docs/Web/API
 
 - [Picture In Picture](Picture-In-Picture)
-- [WebGPU](WebGPU)
 - [Soft Navigations](Soft-Navigations)
+- [Media Session](Media-Session)
+- [WebGPU](WebGPU)
 - [Compute Pressure API](Compute-Pressure-API)
 
 ## 실용주의 프런트엔드
