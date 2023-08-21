@@ -11,6 +11,16 @@ Picture-in-Picture API를 사용하면 웹사이트는 항상 다른 창 위에 
 플로팅 비디오 창을 나타냅니다. width  및 height 속성과 onresize  이벤트 핸들러 속성이 포함되어 있습니다.
 
 ### Instance methods
+Picture-in-Picture API는 [HTMLVideoElement](https://developer.mozilla.org/en-US/docs/Web/API/HTMLVideoElement) 및 [Document](https://developer.mozilla.org/en-US/docs/Web/API/Document) 인터페이스에 메서드를 추가하여 플로팅 비디오 창을 전환할 수 있도록 합니다.
+
+#### Instance methods on the HTMLVideoElement interface
+[HTMLVideoElement.requestPictureInPicture()](https://developer.mozilla.org/en-US/docs/Web/API/HTMLVideoElement/requestPictureInPicture)
+사용자 에이전트가 비디오를  picture-in-picture 모드로 전환할 것을 요청합니다
+
+#### Instance methods on the Document inteface
+[Document.exitPictureInPicture()](https://developer.mozilla.org/en-US/docs/Web/API/Document/exitPictureInPicture)
+
+사용자 에이전트가 picture-in-picture 모드의 요소를 원래 상자로 반환하도록 요청합니다.
 
 ## picture와 photo의 차이점은 무엇인가요?
 "Picture"와 "photo"는 비슷한 의미를 가지고 있지만, 약간의 차이점이 있습니다. 다음은 그 차이점을 설명하는 몇 가지 사실입니다.
