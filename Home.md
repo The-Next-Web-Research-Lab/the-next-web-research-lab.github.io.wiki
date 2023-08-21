@@ -7,6 +7,7 @@
 > 근 미래에 웹 표준이 될 기술을 담았습니다.
 > - https://developer.chrome.com/tags/origin-trials/
 > - https://developer.mozilla.org/ko/docs/Web/API
+> - https://github.com/orgs/WICG/repositories
 
 - (초안) [Picture In Picture](Picture-In-Picture)
 - (초안) [Soft Navigations](Soft-Navigations)
