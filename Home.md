@@ -8,8 +8,8 @@
 > - https://developer.chrome.com/tags/origin-trials/
 > - https://developer.mozilla.org/ko/docs/Web/API
 
-- [Picture In Picture](Picture-In-Picture)
-- [Soft Navigations](Soft-Navigations)
+- (초안) [Picture In Picture](Picture-In-Picture)
+- (초안) [Soft Navigations](Soft-Navigations)
 - [Media Session](Media-Session)
 - [Media Capture and Streams API](Media-Capture-and-Streams-API)
 - [WebGPU](WebGPU)
