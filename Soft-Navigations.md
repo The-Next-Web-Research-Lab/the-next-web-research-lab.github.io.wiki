@@ -53,6 +53,11 @@ SoftNavigationEntry : PerformanceEntry {
 > 아직 공식 배포 전으로 [chrome://flags/#enable-experimental-web-platform-features](chrome://flags/#enable-experimental-web-platform-features) 활성화 후 사용할 수 있음
 
 ```js
+// 지원 확인
+const isSupportedSoftNavigation = PerformanceObserver.supportedEntryTypes.includes('soft-navigation');
+```
+
+```js
 const softNavigations = [];
 const observer = new PerformanceObserver(list => {
   softNavigations.push(...list.getEntries());
