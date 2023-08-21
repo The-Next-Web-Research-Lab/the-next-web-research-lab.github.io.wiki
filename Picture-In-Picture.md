@@ -18,14 +18,5 @@
 ## Picture in picture 의 의미
 ["Picture-in-picture"는 텔레비전 수신기나 유사한 장치의 기능으로, 하나의 프로그램이 전체 TV 화면에 표시되는 동시에 하나 이상의 다른 프로그램이 내장된 창에 표시되는 기능입니다](https://www.collinsdictionary.com/dictionary/english/picture-in-picture)¹⁴. 이 기능은 일반적으로 뉴스 방송에서 사용되며, 주요 이벤트를 보고 있을 때 다른 채널에서 중요한 정보를 놓치지 않도록 도와줍니다¹.
 
-출처: Bing과의 대화, 2023. 8. 2[1](https://www.collinsdictionary.com/dictionary/english/picture-in-picture).
+
 (1) Picture-in-picture definition and meaning | Collins English Dictionary. https://www.collinsdictionary.com/dictionary/english/picture-in-picture.
-([2](https://www.samsung.com/hk_en/support/computing/what-is-the-difference-between-pip-and-pbp/)) What is the difference between PIP and PBP | Samsung Hong Kong. https://www.samsung.com/hk_en/support/computing/what-is-the-difference-between-pip-and-pbp/.
-(3) Picture-in-Picture Extension (by Google) - Chrome Web Store. https://chrome.google.com/webstore/detail/picture-in-picture-extens/hkgfoiooedgoejojocmhlaklaeopbecg.
-(4) Image Definition & Meaning | Dictionary.com. https://www.dictionary.com/browse/image.
-(5) IMAGE | English meaning - Cambridge Dictionary. https://dictionary.cambridge.org/dictionary/english/image.
-(6) undefined. https://creativecommons.org/licenses/by-sa/3.0/.
-(7) undefined. https://en.wikipedia.org/wiki/Critical_reaction_to_24.
-(8) undefined. https://en.wikipedia.org/wiki/Tribal_Dance.
-(9) undefined. https://en.wikipedia.org/wiki/Windows_Movie_Maker.
-([1](https://www.collinsdictionary.com/dictionary/english/picture-in-picture)0) undefined. https://en.wikipedia.org/wiki/KeyHoleTV.
