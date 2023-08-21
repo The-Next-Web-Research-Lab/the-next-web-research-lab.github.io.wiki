@@ -32,3 +32,33 @@ PerformanceTimeline#168는 Soft Navigation에 대한 성능 지표를 더 잘 �
 위의 휴리스틱은 작업을 추적할 수 있는 능력과 그 증명력에 의존합니다. 우리는 특정 작업이 다른 사람에 의해 게시되었다는 것을 말할 수 있어야 하며, DOM dirtying와 Soft Navigation을 트리거한 이벤트 핸들러의 URL 수정 사이에 인과관계 체인을 만들 수 있어야 합니다.
 
 Note: 위의 휴리스틱을 올바르게 지정하려면 이벤트 루프 처리의 일부로 TaskAttribution을 지정해야 합니다.
+
+## Proposed API shape
+```
+SoftNavigationEntry : PerformanceEntry {
+  unsigned long NavigationId;
+}
+```
+
+[NavigationId](https://pr-preview.s3.amazonaws.com/w3c/performance-timeline/192/ca6936d...clelland:6e5497e.html#dom-performanceentry-navigationid)는 Performance Timeline 내에 정의됩니다. ([explainer](https://docs.google.com/document/d/1sUPyBLPYtKPyyuu1-3XqJT1QUE6n0cRBZP5IfH8cjQE/edit?resourcekey=0-PpjDpPLPsFk8ips35GXj1w))
+
+`PerformanceEntry` 상속의 의미는 `startTime`, `name,` entryType`, `duration`을 포함하는 것입니다.
+- `startTime`은 사용자의 클릭을 받은 시점을 정의합니다.
+- `name`은 Soft Navigation을 나타내는 히스토리 항목의 URL 입니다.
+- `entryType`은 "soft-navigation"입니다.
+- `duration`은 아직 유용한 값이 명확하지 않다.
+
+## Examples
+```js
+const softNavigations = [];
+const observer = new PerformanceObserver(list => {
+  softNavigations.push(...list.getEntries());
+});
+
+observer.observe({
+  type: 'soft-navigatino'
+});
+```
+
+```js
+```
