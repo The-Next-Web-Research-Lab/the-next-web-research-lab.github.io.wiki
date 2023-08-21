@@ -1,1 +1,1 @@
-> - https://developer.chrome.com/blog/soft-navigations-experiment/
+> - https://github.com/WICG/soft-navigations
