@@ -100,3 +100,28 @@ lcpObserver.observe({
     includeSoftNavigationObservations: true
 });
 ```
+```
+// SoftNavigationEntry
+{
+    "name": "https://github.com/WICG/soft-navigations/blob/main/README.md",
+    "entryType": "soft-navigation",
+    "startTime": 20203.599999904633,
+    "duration": 0,
+    "navigationId": "4d5a5f9a-ff90-4371-bb28-c03dc4ceb48e"
+}
+
+// LargestContentfulPaint
+{
+    "name": "",
+    "entryType": "largest-contentful-paint",
+    "startTime": 20803.799999952316,
+    "duration": 0,
+    "navigationId": "4d5a5f9a-ff90-4371-bb28-c03dc4ceb48e",
+    "size": 94129,
+    "renderTime": 20803.799,
+    "loadTime": 0,
+    "firstAnimatedFrameTime": 0,
+    "id": "",
+    "url": ""
+}
+```
