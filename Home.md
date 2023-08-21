@@ -11,6 +11,7 @@
 - [Picture In Picture](Picture-In-Picture)
 - [Soft Navigations](Soft-Navigations)
 - [Media Session](Media-Session)
+- [Media Capture and Streams API](Media-Capture-and-Streams-API)
 - [WebGPU](WebGPU)
 - [Compute Pressure API](Compute-Pressure-API)
 
