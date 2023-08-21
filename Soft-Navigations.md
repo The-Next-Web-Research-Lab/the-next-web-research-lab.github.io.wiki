@@ -50,7 +50,7 @@ SoftNavigationEntry : PerformanceEntry {
 - `duration`은 아직 유용한 값이 명확하지 않다.
 
 ## Examples
-> [chrome://flags/#enable-experimental-web-platform-features](chrome://flags/#enable-experimental-web-platform-features)을 활
+> 아직 공식 배포 전으로 [chrome://flags/#enable-experimental-web-platform-features](chrome://flags/#enable-experimental-web-platform-features) 활성화 후 사용할 수 있음
 
 ```js
 const softNavigations = [];
