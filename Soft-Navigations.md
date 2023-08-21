@@ -24,3 +24,6 @@ PerformanceTimeline#168는 Soft Navigation에 대한 성능 지표를 더 잘 �
 - "클릭" 이벤트의 경우 핸들러는 History.pushState() 또는 History.placeState() 호출 또는 문서 위치 변경을 포함하는 태스크를 트리거했습니다.
 - 작업은 DOM 요소를 수정합니다.
   - 우리는 휴리스틱이 너무 광범위하고 내비게이션으로 간주되어서는 안 되는 수정 사항을 캡처하는 경우를 대비하여 "의미 있는" DOM 수정 사항과 관련하여 특정 DOM 요소 또는 기타 휴리스틱으로 제한하려고 할 수 있습니다.
+- contentful element가 포함된 다음 페인트는 Soft Navigation의 FCP로 간주됩니다.
+- 다음 largest contentful element는 LCP 항목을 트리거합니다.
+- 마지막으로, 우리는 특정 기간(예: Y초당 X)에 탐지되는 Soft Navigation의 양을 제한하는 것을 고려해야 합니다.
