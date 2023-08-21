@@ -1,6 +1,9 @@
 > https://www.getcontrast.io/learn/using-document-picture-in-picture-and-insertable-streams-apis-to-record-your-screen-and-camera
 
+## Picture-in-Picture API
 > https://developer.mozilla.org/en-US/docs/Web/API/Picture-in-Picture_API
+
+Picture-in-Picture API를 사용하면 웹사이트는 항상 다른 창 위에 플로팅 비디오 창을 만들 수 있기 때문에 사용자는 다른 콘텐츠 사이트 및 디바이스 상의 애플리케이션과 상호 작용하면서 미디어를 계속 소비할 수 있습니다.
 
 ## picture와 photo의 차이점은 무엇인가요?
 "Picture"와 "photo"는 비슷한 의미를 가지고 있지만, 약간의 차이점이 있습니다. 다음은 그 차이점을 설명하는 몇 가지 사실입니다.
