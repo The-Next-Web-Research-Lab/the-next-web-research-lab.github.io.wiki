@@ -27,3 +27,8 @@ PerformanceTimeline#168는 Soft Navigation에 대한 성능 지표를 더 잘 �
 - contentful element가 포함된 다음 페인트는 Soft Navigation의 FCP로 간주됩니다.
 - 다음 largest contentful element는 LCP 항목을 트리거합니다.
 - 마지막으로, 우리는 특정 기간(예: Y초당 X)에 탐지되는 Soft Navigation의 양을 제한하는 것을 고려해야 합니다.
+
+### [Task attribution](https://bit.ly/task-attribution)
+위의 휴리스틱은 작업을 추적할 수 있는 능력과 그 증명력에 의존합니다. 우리는 특정 작업이 다른 사람에 의해 게시되었다는 것을 말할 수 있어야 하며, DOM dirtying와 Soft Navigation을 트리거한 이벤트 핸들러의 URL 수정 사이에 인과관계 체인을 만들 수 있어야 합니다.
+
+Note: 위의 휴리스틱을 올바르게 지정하려면 이벤트 루프 처리의 일부로 TaskAttribution을 지정해야 합니다.
