@@ -56,9 +56,22 @@ const observer = new PerformanceObserver(list => {
 });
 
 observer.observe({
-  type: 'soft-navigatino'
+  type: 'soft-navigation'
 });
-```
 
-```js
+const lcpEntries = [];
+const observer = new PerformanceObserver(list => {
+  lcpEntries.push(...list.getEntries());
+});
+
+observer.observe({
+  type: 'largest-contentful-paint',
+  includeSoftNavigationObservations: true
+});
+
+for (const entry of lcpEntries) {
+  const id = entry.navigationId;
+  const nav = softNavigations.filter(entry => entry.navigationId === id)[0];
+  entry.lcp_duration = entry.startTime - nav.startTime;
+}
 ```
