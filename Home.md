@@ -43,7 +43,6 @@
   - 8/22 (초안) [이미 로드한 리소스 최적화](이미-로드한-리소스-최적화)
   - 8/23 (초안) [레이아웃 쉬프트 최적화](레이아웃-쉬프트-최적화)
   - 8/24 (초안) [리렌더링 최적화](리렌더링-최적화)
-
 - 8/28~31 "유용한 웹 서비스" 카테고리 추가
   - https://github.com/ChoDragon9/posts/wiki/%EC%B0%B8%EA%B3%A0%EC%82%AC%EC%9D%B4%ED%8A%B8#%EA%B7%B8%EB%A6%BC-%EA%B7%B8%EB%A6%AC%EA%B8%B0-%ED%88%B4
   - https://github.com/ChoDragon9/posts/wiki/%EC%B0%B8%EA%B3%A0%EC%82%AC%EC%9D%B4%ED%8A%B8#%EC%9C%A0%EC%9A%A9%ED%95%9C-%EC%84%9C%EB%B9%84%EC%8A%A4
