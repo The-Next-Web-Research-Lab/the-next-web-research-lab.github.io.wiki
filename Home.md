@@ -16,6 +16,8 @@
   - [Audio Output Devices API](Audio-Output-Devices-API)
 - Fetch
   - [Background Fetch API](Background-Fetch-API)
+- Offline
+  - [Background Synchronization API](Background-Synchronization-API)
 - (초안) [Soft Navigations](Soft-Navigations)
 - [WebGPU](WebGPU)
 - [Compute Pressure API](Compute-Pressure-API)
