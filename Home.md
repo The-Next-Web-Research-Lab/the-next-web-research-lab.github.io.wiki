@@ -29,6 +29,8 @@
 ## 실용주의 프런트엔드
 > 시니어 프런트엔드 개발자가 되는 과정에서 중요한 노하우를 담았습니다.
 
+- [Beacon API](Beacon-API)
+- [Broadcast Channel API](Broadcast Channel API)
 - [이벤트 루프 테스크 큐](이벤트-루프-테스크-큐)
 
 ## 경험 정리
