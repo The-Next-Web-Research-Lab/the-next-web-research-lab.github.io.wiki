@@ -9,10 +9,12 @@
 > - https://developer.mozilla.org/ko/docs/Web/API
 > - https://github.com/orgs/WICG/repositories
 
-- (초안) [Picture In Picture](Picture-In-Picture)
+- Media
+  - (초안) [Picture In Picture](Picture-In-Picture)
+  - [Media Session](Media-Session)
+  - [Media Capture and Streams API](Media-Capture-and-Streams-API)
+  - [Audio Output Devices API](Audio-Output-Devices-API)
 - (초안) [Soft Navigations](Soft-Navigations)
-- [Media Session](Media-Session)
-- [Media Capture and Streams API](Media-Capture-and-Streams-API)
 - [WebGPU](WebGPU)
 - [Compute Pressure API](Compute-Pressure-API)
 
