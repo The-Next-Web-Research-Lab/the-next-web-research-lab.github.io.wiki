@@ -18,6 +18,8 @@
   - [Background Fetch API](Background-Fetch-API)
 - Offline
   - [Background Synchronization API](Background-Synchronization-API)
+- Event Loop
+  - [Cooperative Scheduling of Background Tasks API](Cooperative-Scheduling-of-Background-Tasks-API)
 - (초안) [Soft Navigations](Soft-Navigations)
 - [WebGPU](WebGPU)
 - [Compute Pressure API](Compute-Pressure-API)
