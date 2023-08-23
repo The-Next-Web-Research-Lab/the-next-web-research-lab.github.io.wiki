@@ -31,6 +31,7 @@
 
 - [Beacon API](Beacon-API)
 - [Broadcast Channel API](Broadcast-Channel-API)
+- [CSS Font Loading API](CSS-Font-Loading-API)
 - [이벤트 루프 테스크 큐](이벤트-루프-테스크-큐)
 
 ## 경험 정리
