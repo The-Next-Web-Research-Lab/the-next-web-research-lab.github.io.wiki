@@ -23,6 +23,7 @@
 - (초안) [Soft Navigations](Soft-Navigations)
 - [WebGPU](WebGPU)
 - [Compute Pressure API](Compute-Pressure-API)
+- [Barcode Detection API](Barcode-Detection-API)
 
 ## 실용주의 프런트엔드
 > 시니어 프런트엔드 개발자가 되는 과정에서 중요한 노하우를 담았습니다.
