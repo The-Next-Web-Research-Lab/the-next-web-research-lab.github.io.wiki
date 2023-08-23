@@ -14,6 +14,8 @@
   - [Media Session](Media-Session)
   - [Media Capture and Streams API](Media-Capture-and-Streams-API)
   - [Audio Output Devices API](Audio-Output-Devices-API)
+- Fetch
+  - [Background Fetch API](Background-Fetch-API)
 - (초안) [Soft Navigations](Soft-Navigations)
 - [WebGPU](WebGPU)
 - [Compute Pressure API](Compute-Pressure-API)
