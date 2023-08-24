@@ -1,5 +1,7 @@
 > 우선 두서없이 작성하고 목차 만들기
 
+- [오늘날 우리는 컴퓨터라 부른다](오늘날-우리는-컴퓨터라-부른다)
+
 ## 독학캠프
 > https://github.com/The-Next-Web-Research-Lab/doghag-camp
 
