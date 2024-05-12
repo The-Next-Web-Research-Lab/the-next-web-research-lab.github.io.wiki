@@ -1,6 +1,5 @@
 ## 추후 작업
 - [ ] Open Graph - 별도로 지원하지는 않음. [transformPageData](https://vitepress.dev/reference/site-config#transformhead) 직접 구현해야함.
-- [ ] 홈 디자인 변경 
 
 > 우선 두서없이 작성하고 목차 만들기
 
